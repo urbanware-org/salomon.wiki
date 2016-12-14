@@ -62,7 +62,7 @@ to get the requested result:
 
 ![SaLoMon output](http://urbanware.org/github/salomon/salomon_output.png)
 
-> :information_source: **Notice:**
+> :bulb: **Notice:**
 >
 > The `--no-follow` argument is required if you just want to colorize an existing file that does not grow ("analyze" the file). If you want to watch and colorize a growing log file ("monitor" the file), leave the argument off.
 >
