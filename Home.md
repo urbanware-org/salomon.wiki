@@ -1,4 +1,6 @@
-#![SaLoMon logo](http://www.urbanware.org/images/logo_salomon.png) *SaLoMon*
+# <img src="https://github.com/urbanware-org/salomon/blob/master/salomon.png" height=48px width=48px alt="SaLoMon logo"> *SaLoMon*
+
+
 
 For now, this is just a page showing a simple usage example.
 
