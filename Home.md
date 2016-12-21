@@ -1,4 +1,4 @@
-# <img src="https://github.com/urbanware-org/salomon/blob/master/salomon.png" height=48px width=48px alt="SaLoMon logo"> *SaLoMon*
+# <img src="https://github.com/urbanware-org/salomon/blob/master/salomon.png" alt="SaLoMon logo" height=64px width=64px align="right"/> *SaLoMon*
 
 
 
