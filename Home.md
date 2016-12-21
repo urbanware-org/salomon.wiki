@@ -1,6 +1,4 @@
-# <img src="https://github.com/urbanware-org/salomon/blob/master/salomon.png" alt="SaLoMon logo" height=64px width=64px align="right"/> *SaLoMon*
-
-
+# *SaLoMon* <img src="https://github.com/urbanware-org/salomon/blob/master/salomon.png" alt="SaLoMon logo" height=48px width=48px align="right"/> 
 
 For now, this is just a page showing a simple usage example.
 
