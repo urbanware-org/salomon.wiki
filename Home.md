@@ -4,7 +4,7 @@ For now, this is just a page showing a simple usage example.
 
 Details about the features and use of *SaLoMon* can be found inside the `docs` sub-directory of the project.
 
-## Example
+## Quick start guide
 
 ### Starting situation
 
