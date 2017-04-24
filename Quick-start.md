@@ -1,8 +1,8 @@
-### Quick start guide
+# Quick start guide
 
-This is a short example for getting started with *SaLoMon*.
+This is a short usage example for getting started with *SaLoMon*.
 
-### Starting situation
+## Starting situation
 
 Let us assume that you have the log file `/var/log/foobar.log` containing these lines
 
@@ -32,7 +32,7 @@ Colorize lines containing the term ...
 * `notice` in **light blue** and
 * `read` in **light purple**.
 
-### Color config file
+## Color config file
 
 Create a file with the following content:
 
@@ -48,7 +48,7 @@ lightpurple read
 
 Save it as `log_colors.cfg` into the `colors` sub-directory.
 
-### Run *SaLoMon*
+## Run *SaLoMon*
 
 Now, you can simply execute the following command
 
@@ -61,5 +61,3 @@ to get the requested result:
 ![SaLoMon output](http://urbanware.org/github/salomon/salomon_output.png)
 
 The `--no-follow` argument used above is required if you just want to colorize an existing file that does not grow ("analyze" the file). If you want to watch and colorize a growing log file ("monitor" the file), leave the argument off.
-
-Details can be found inside the documentation file `usage_salomon.txt` located in the `docs` sub-directory.
