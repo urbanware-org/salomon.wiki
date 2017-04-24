@@ -4,8 +4,8 @@
 
 ### Quick start
 
-You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](../Quick-start).
+You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
 
 ### Usage details
 
-For now, there are no wiki pages describing the details, so please refer to the included [documentation files](../../tree/master/docs).
+For now, there are no wiki pages describing the details, so please refer to the included [documentation files](../tree/master/docs).
