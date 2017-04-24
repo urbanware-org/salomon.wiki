@@ -1,4 +1,4 @@
-# *SaLoMon* wiki <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
+# *SaLoMon* Wiki <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
 
 ## Contents
 
