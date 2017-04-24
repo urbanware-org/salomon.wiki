@@ -1,1 +1,7 @@
-# *SaLoMon* wiki <img src="https://github.com/urbanware-org/salomon/blob/master/salomon.png" alt="SaLoMon logo" height=48px width=48px align="right"/> 
+# *SaLoMon* wiki <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
+
+## Contents
+
+### Quick start
+
+You can get started with *SaLoMon* in less than two minutes by reading [quick start guide](../Quick-start).
