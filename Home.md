@@ -12,7 +12,7 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 
 ## Palette for 256 colors
 
-Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of just 16 pre-defined colors to highlight the output.
+Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of the first 16 pre-defined colors to highlight the output.
 
 <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon_256colors.png" alt="256-color palette"/>
 
