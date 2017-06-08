@@ -4,7 +4,7 @@ This is a short usage example for getting started with *SaLoMon*.
 
 ## Starting situation
 
-Let us assume that you have the log file `/var/log/foobar.log` containing these lines
+Inside the `samples` sub-directory you can find the file `foobar.log` containing these lines
 
 ```
 2014-04-02 01:04:16 Starting foobar service
@@ -24,36 +24,36 @@ Let us assume that you have the log file `/var/log/foobar.log` containing these 
 and you want to highlight its contents as follows.
 
 Colorize lines containing the term ...
-* `error` in **light red**,
-* `warn` in **yellow**,
-* `success` in **light green**,
+* `notice` in **light blue**,
 * `start` in **light cyan**,
 * `stop` also in **light cyan**,
-* `notice` in **light blue** and
-* `read` in **light purple**.
+* `success` in **light green**,
+* `read` in **light purple**,
+* `error` in **light red** and
+* `warn` in **yellow**.
 
 ## Color config file
 
 Create a file with the following content:
 
 ```
-lightred error
-yellow warn
-lightgreen success
-lightcyan start
-lightcyan stop
-lightblue notice
-lightpurple read
+lightblue       notice
+lightcyan       start
+lightcyan       stop
+lightgreen      success
+lightpurple     read
+lightred        error
+yellow          warn
 ```
 
-Save it as `log_colors.cfg` into the `colors` sub-directory.
+Save it as `foobar.cfg` into the `colors` sub-directory.
 
 ## Run *SaLoMon*
 
 Now, you can simply execute the following command
 
 ```bash
-$ ./salomon.sh -i /var/log/foobar.log -c log_colors.cfg --no-follow
+$ ./salomon.sh -a analyze -c foobar.cfg -i samples/foobar.log
 ```
 
 to get the requested result:
