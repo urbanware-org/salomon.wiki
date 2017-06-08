@@ -59,5 +59,3 @@ $ ./salomon.sh -a analyze -c foobar.cfg -i samples/foobar.log
 to get the requested result:
 
 ![SaLoMon output](https://github.com/urbanware-org/salomon/blob/master/wiki/salomon_output.png)
-
-The `--no-follow` argument used above is required if you just want to colorize an existing file that does not grow ("analyze" the file). If you want to watch and colorize a growing log file ("monitor" the file), leave the argument off.
