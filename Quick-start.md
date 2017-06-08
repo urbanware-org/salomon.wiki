@@ -21,9 +21,9 @@ Inside the `samples` sub-directory you can find the file `foobar.log` containing
 2014-04-02 01:04:36 Stopping foobar service
 ```
 
-and let us assume that you want to highlight its contents as follows.
+and let us assume that you want to highlight its contents as follows:
 
-Colorize lines containing the term ...
+Lines containing the term ...
 * `notice` in **light blue**,
 * `start` in **light cyan**,
 * `stop` also in **light cyan**,
