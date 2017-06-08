@@ -1,5 +1,11 @@
 # *SaLoMon* Wiki <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
 
+**Table of contents**
+* [Quick start](#quick-start)
+* [Palette for 256 colors](#palette-for-256-colors)
+* [Usage details](#usage-details)
+----
+
 ## Quick start
 
 You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
