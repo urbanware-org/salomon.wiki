@@ -10,6 +10,8 @@ Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead o
 
 <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon_256colors.png" alt="256-color palette"/>
 
+Further information can be found inside the file `sample_colors.cfg` inside the `colors` sub-directory.
+
 ## Usage details
 
 For now, there are no wiki pages describing the details, so please refer to the included [documentation files](../tree/master/docs).
