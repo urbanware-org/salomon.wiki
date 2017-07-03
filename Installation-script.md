@@ -1,6 +1,8 @@
-The installation script allows to install or uninstall the project automatically.
+The installation script allows to [install](Install) or [uninstall](Uninstall) the project automatically.
 
 Notice that both processes require superuser privileges.
+
+Details can be found inside the `usage_install.txt` file in the `docs` sub-directory of the project.
 
 ## Install
 
