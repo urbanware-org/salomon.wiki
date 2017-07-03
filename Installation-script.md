@@ -38,13 +38,6 @@ or directly when logged in as `root`):
 # ./install.sh -u
 ```
 
-```
-$ sudo ./install.sh -u
-```
-```
-# ./install.sh -u
-```
-
 ## Further information
 
 Details can be found inside the `usage_install.txt` file in the `docs` sub-directory of the project.
