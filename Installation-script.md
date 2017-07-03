@@ -6,11 +6,14 @@ Notice that both processes require superuser privileges.
 
 The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If the directory `/usr/local/bin` does not exist, the symbolic link will be created inside `/usr/bin` instead.
 
-Now, to install, type one of the following commands, depending on the way you prefer (either as normal user via `sudo` or directly when logged in as `root`):
+Now, to install, type one of the following commands, depending on the way you prefer.
 
+Either as normal user via `sudo` 
 ```
 $ sudo ./install.sh
 ```
+or directly when logged in as `root`):
+
 ```
 # ./install.sh
 ```
@@ -23,7 +26,17 @@ $ salomon --help
 
 ## Uninstall
 
-To uninstall, type one of the following commands, depending on the way you prefer (either as normal user via `sudo` or directly when logged in as `root`):
+To uninstall, type one of the following commands, depending on the way you prefer.
+
+Either as normal user via `sudo` 
+```
+$ sudo ./install.sh -u
+```
+or directly when logged in as `root`):
+
+```
+# ./install.sh -u
+```
 
 ```
 $ sudo ./install.sh -u
