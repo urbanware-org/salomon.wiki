@@ -11,11 +11,13 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 
 ## Documentation
 
-Information about the usage of the components can be found here:
+Fundamental information about the usage of the components can be found here:
 
 * [Main component](Main-component) (not available, yet)
 * [Installation script](Installation-script)
 * [Compatibility script](Compatibility-script)
+
+In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
 
 ## Palette for 256 colors
 
