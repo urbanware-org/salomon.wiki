@@ -7,7 +7,7 @@ The project will be installed to `/opt/salomon` and a symbolic link to its main 
 
 Now, to install, type one of the following commands, depending on the way you want to install it (either as normal user via `sudo` or directly when logged in as `root`):
 
-```bash
+```
 $ sudo ./install.sh
 ```
 ```
@@ -15,7 +15,7 @@ $ sudo ./install.sh
 ```
 After installing *SaLoMon*, it can simply be run by typing its name in lowercase followed by the arguments to use. For example:
 
-```bash
+```
 $ salomon --help
 ```
 
