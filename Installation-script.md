@@ -1,6 +1,6 @@
 The installation script allows to [install](#install) or [uninstall](#uninstall) the project automatically.
 
-Notice that both processes require superuser privileges.
+Notice that both processes require **superuser privileges**.
 
 Details can be found inside the `usage_install.txt` file in the `docs` sub-directory of the project.
 
