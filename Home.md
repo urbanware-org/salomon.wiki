@@ -1,6 +1,4 @@
-# *SaLoMon* Wiki <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
-
-**Table of contents**
+**Table of contents** <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
 * [Quick start](#quick-start)
 * [Documentation](#usage-details)
 * [Palette for 256 colors](#palette-for-256-colors)
