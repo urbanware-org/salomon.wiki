@@ -5,7 +5,7 @@
 
 ----
 
-## Quick start
+# Quick start
 
 You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
 
