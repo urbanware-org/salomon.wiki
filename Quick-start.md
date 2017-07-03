@@ -1,5 +1,3 @@
-# Quick start guide
-
 This is a short and simple usage example for getting started with *SaLoMon*.
 
 ## Starting situation
