@@ -1,4 +1,4 @@
-The installation script allows to [install](#install) or [uninstall](#uninstall) the project automatically.
+This script allows to [install](#install) or [uninstall](#uninstall) the project automatically.
 
 Notice that both processes require **superuser privileges**.
 
