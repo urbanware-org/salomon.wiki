@@ -6,4 +6,4 @@ Simply run the script without any arguments (there are no command-line arguments
 $ ./compat.sh
 ```
 
-Further details can be found inside the `usage_compat.txt` file in the `docs` sub-directory of the project.
+Details can be found inside the `usage_compat.txt` file in the `docs` sub-directory of the project.
