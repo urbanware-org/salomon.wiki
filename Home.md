@@ -11,9 +11,13 @@
 
 You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
 
-## Usage details
+## Documentation
 
-For now, there are no wiki pages describing the details, so please refer to the included [documentation files](../tree/master/docs).
+Details about the usage of the components can be found here:
+
+* [Main component](Quick-start)
+* [Install script](Quick-start)
+* [Compatibility script](Quick-start)
 
 ## Palette for 256 colors
 
