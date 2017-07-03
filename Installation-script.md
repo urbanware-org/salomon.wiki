@@ -26,6 +26,8 @@ After installing *SaLoMon*, it can simply be run by typing its name in lowercase
 $ salomon --help
 ```
 
+[Top](#)
+
 ## Uninstall
 
 To uninstall, type one of the following commands, depending on the way you prefer.
@@ -39,3 +41,5 @@ or directly when logged in as **root**):
 ```
 # ./install.sh -u
 ```
+
+[Top](#)
