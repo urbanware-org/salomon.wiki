@@ -2,7 +2,7 @@ The compatibility script checks if *SaLoMon* will run in the current environment
 
 Simply run the script without any arguments (there are no command-line arguments anyway).
 
-```bash
+```
 $ ./compat.sh
 ```
 
