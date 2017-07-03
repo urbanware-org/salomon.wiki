@@ -7,3 +7,5 @@ Simply run the compatibility check script without any arguments. There are no co
 ```bash
 $ ./compat.sh
 ```
+
+Further details can be found inside the `usage_compat.txt` file in the `docs` sub-directory of the project.
