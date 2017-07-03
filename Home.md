@@ -9,7 +9,7 @@
 
 You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
 
-## Documentation
+# Documentation
 
 Details about the usage of the components can be found here:
 
@@ -17,7 +17,7 @@ Details about the usage of the components can be found here:
 * [Install script](Quick-start)
 * [Compatibility script](Compatibility-script)
 
-## Palette for 256 colors
+# Palette for 256 colors
 
 Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of the first 16 pre-defined colors to highlight the output.
 
