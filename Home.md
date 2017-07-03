@@ -21,7 +21,7 @@ In the `docs` sub-directory of the project, there are plain text files containin
 
 ## Palette for 256 colors
 
-Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of the first 16 pre-defined colors to highlight the output.
+Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of the first typical 16 pre-defined colors to highlight the output.
 
 <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon_256colors.png" alt="256-color palette"/>
 
