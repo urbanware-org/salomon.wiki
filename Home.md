@@ -17,7 +17,7 @@ Details about the usage of the components can be found here:
 
 * [Main component](Quick-start)
 * [Install script](Quick-start)
-* [Compatibility script](Quick-start)
+* [Compatibility script](Compatibility-script)
 
 ## Palette for 256 colors
 
