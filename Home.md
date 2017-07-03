@@ -11,9 +11,9 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 
 ## Documentation
 
-Details about the usage of the components can be found here:
+Information about the usage of the components can be found here:
 
-* [Main component](Quick-start) FIXME
+* [Main component](Main-component) (not available, yet)
 * [Installation script](Installation-script)
 * [Compatibility script](Compatibility-script)
 
