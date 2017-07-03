@@ -2,13 +2,18 @@
 
 **Table of contents**
 * [Quick start](#quick-start)
+* [Documentation](#usage-details)
 * [Palette for 256 colors](#palette-for-256-colors)
-* [Usage details](#usage-details)
+
 ----
 
 ## Quick start
 
 You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
+
+## Usage details
+
+For now, there are no wiki pages describing the details, so please refer to the included [documentation files](../tree/master/docs).
 
 ## Palette for 256 colors
 
@@ -18,6 +23,4 @@ Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead o
 
 Further information can be found inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
-## Usage details
 
-For now, there are no wiki pages describing the details, so please refer to the included [documentation files](../tree/master/docs).
