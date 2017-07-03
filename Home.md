@@ -14,7 +14,7 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 Details about the usage of the components can be found here:
 
 * [Main component](Quick-start) FIXME
-* [Install script](Install-script)
+* [Installation script](Installation-script)
 * [Compatibility script](Compatibility-script)
 
 ## Palette for 256 colors
