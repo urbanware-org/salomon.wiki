@@ -2,15 +2,21 @@ The installation script allows to install or uninstall the project automatically
 
 Notice that this process requires superuser privileges.
 
+## Install
 The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If the directory `/usr/local/bin` does not exist, the symbolic link will be created inside `/usr/bin` instead.
 
-Now, to install, type one of the following commands
+Now, to install, type one of the following commands, depending on the way you want to install it (either as normal user via `sudo` or directly when logged in as `root`):
 
 ```bash
 $ sudo ./install.sh
 ```
 ```
 # ./install.sh
+```
+After installing *SaLoMon*, it can simply be run by typing its name in lowercase followed by the arguments to use. For example:
+
+```bash
+$ salomon --help
 ```
 
 Further details can be found inside the `usage_install.txt` file in the `docs` sub-directory of the project.
