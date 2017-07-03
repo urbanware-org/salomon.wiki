@@ -14,7 +14,7 @@ Either as normal user via `sudo`
 ```
 $ sudo ./install.sh
 ```
-or directly when logged in as **root**):
+or directly when logged in as **root**:
 
 ```
 # ./install.sh
@@ -36,7 +36,7 @@ Either as normal user via `sudo`
 ```
 $ sudo ./install.sh -u
 ```
-or directly when logged in as **root**):
+or directly when logged in as **root**:
 
 ```
 # ./install.sh -u
