@@ -9,7 +9,7 @@ Now, to install, type one of the following commands
 ```bash
 $ sudo ./install.sh
 ```
-```bash
+```
 # ./install.sh
 ```
 
