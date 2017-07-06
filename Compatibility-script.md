@@ -1,6 +1,6 @@
 This script checks if *SaLoMon* will run in the current environment.
 
-== Run ==
+## Run
 
 Simply run it without any arguments (there are no command-line arguments available anyway).
 
