@@ -15,7 +15,7 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 
 Fundamental information about the usage of the components can be found here:
 
-* [Main component](#) (not yet available, see `usage_salomon.txt` instead)
+* Main component (not yet available, see `usage_salomon.txt` instead)
 * [Installation script](Installation-script)
 * [Compatibility script](Compatibility-script)
 
