@@ -44,14 +44,14 @@ lightred        error
 yellow          warn
 ```
 
-Save it as `foobar.cfg` into the `colors` sub-directory.
+Save it as `log_colors.cfg` into the `colors` sub-directory.
 
 ## Run *SaLoMon*
 
 Now, you can simply execute the following command
 
 ```bash
-$ ./salomon.sh -a analyze -c foobar.cfg -i samples/foobar.log
+$ ./salomon.sh -a analyze -c log_colors.cfg -i samples/foobar.log
 ```
 
 to get the requested result:
