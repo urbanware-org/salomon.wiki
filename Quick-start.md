@@ -58,4 +58,4 @@ to get the requested result:
 
 ![SaLoMon output](https://github.com/urbanware-org/salomon/blob/master/wiki/salomon_output.png)
 
-The `analyze` mode will simply output the log file as it is when executing the command. If you want to follow the log file contents to instantly see when there are new entries, you may use the `monitor` mode instead.
+The `analyze` mode used above will simply output the log file as it is when executing the command. If you want to follow the log file contents to instantly see when there are new entries, you may use the `monitor` mode instead.
