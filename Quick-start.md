@@ -1,4 +1,4 @@
-This is a short and simple usage example for getting started with *SaLoMon*.
+This is a short and simple usage example for getting started with _SaLoMon_.
 
 ## Starting situation
 
@@ -22,13 +22,13 @@ Inside the `samples` sub-directory you can find the file `foobar.log` containing
 and let us assume that you want to highlight its contents as follows:
 
 Lines containing the term ...
-* `notice` in **light blue**,
-* `start` in **light cyan**,
-* `stop` also in **light cyan**,
-* `success` in **light green**,
-* `read` in **light purple**,
-* `error` in **light red** and
-* `warn` in **yellow**.
+*   `notice` in **light blue**,
+*   `start` in **light cyan**,
+*   `stop` also in **light cyan**,
+*   `success` in **light green**,
+*   `read` in **light purple**,
+*   `error` in **light red** and
+*   `warn` in **yellow**.
 
 ## Color config file
 
@@ -46,7 +46,7 @@ yellow          warn
 
 Save it as `log_colors.cfg` into the `colors` sub-directory.
 
-## Run *SaLoMon*
+## Run _SaLoMon_
 
 Now, you can simply execute the following command
 
