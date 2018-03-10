@@ -1,15 +1,15 @@
 # _SaLoMon_ <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
 
-**Table of contents** 
-* [Quick start](#quick-start)
-* [Documentation](#documentation)
-* [Palette for 256 colors](#palette-for-256-colors)
+**Table of contents**
+*   [Quick start](#quick-start)
+*   [Documentation](#documentation)
+*   [Palette for 256 colors](#palette-for-256-colors)
 
 ----
 
 ## Quick start
 
-You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
+You can get started with _SaLoMon_ in less than two minutes by reading the [quick start guide](Quick-start).
 
 [Top](#)
 
@@ -17,9 +17,9 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 
 Fundamental information about the usage of the components can be found here:
 
-* Main component (not yet available, see `usage_salomon.txt` instead)
-* [Installation script](Installation-script)
-* [Compatibility script](Compatibility-script)
+*   Main component (not yet available, see `usage_salomon.txt` instead)
+*   [Installation script](Installation-script)
+*   [Compatibility script](Compatibility-script)
 
 In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
 
@@ -27,7 +27,7 @@ In the `docs` sub-directory of the project, there are plain text files containin
 
 ## Palette for 256 colors
 
-Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
+Since _SaLoMon_ version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
 
 Further information can be found inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
