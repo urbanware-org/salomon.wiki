@@ -1,4 +1,4 @@
-This script checks if *SaLoMon* will run in the current environment.
+This script checks if _SaLoMon_ will run in the current environment.
 
 ## Perform check
 
