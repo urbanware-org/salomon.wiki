@@ -1,4 +1,4 @@
-# _SaLoMon_ <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
+# *SaLoMon* <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
 
 **Table of contents**
 *   [Quick start](#quick-start)
@@ -9,7 +9,7 @@
 
 ## Quick start
 
-You can get started with _SaLoMon_ in less than two minutes by reading the [quick start guide](Quick-start).
+You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
 
 [Top](#)
 
@@ -27,7 +27,7 @@ In the `docs` sub-directory of the project, there are plain text files containin
 
 ## Palette for 256 colors
 
-Since _SaLoMon_ version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
+Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
 
 Further information can be found inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
