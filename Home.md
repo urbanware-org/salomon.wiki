@@ -1,4 +1,4 @@
-# ***SaLoMon*** <img src="https://github.com/urbanware-org/salomon/blob/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
+# ***SaLoMon*** <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
 
 **Table of contents**
 *   [Quick start](#quick-start)
