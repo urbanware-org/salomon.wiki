@@ -4,6 +4,7 @@
 *   [Quick start](#quick-start)
 *   [Documentation](#documentation)
 *   [Palette for 256 colors](#palette-for-256-colors)
+*   [Useless facts](#useless-facts)
 
 ----
 
@@ -32,5 +33,14 @@ Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead o
 Further information can be found inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png" alt="256-color palette"/>
+
+[Top](#)
+
+## Useless facts
+
+### Miscellaneous
+
+*   The project name is an abbreviation for ***Sa****ne* ***Lo****g* *File* ***Mon****itor*.
+*   The first version uploaded on *GitHub* was *SaLoMon* 1.6.2 built on April 30<sup>th</sup>, 2015.
 
 [Top](#)
