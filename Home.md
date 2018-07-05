@@ -43,4 +43,12 @@ Further information can be found inside the file `sample_colors.cfg` located in 
 *   The project name is an abbreviation for ***Sa****ne* ***Lo****g* *File* ***Mon****itor*.
 *   The first version uploaded on *GitHub* was *SaLoMon* 1.6.2 built on April 30<sup>th</sup>, 2015.
 
+### *PyLoMon* project
+
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="SaLoMon logo" align="left"/>When I started developing *SaLoMon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
+
+During this realization I thought about rewriting the project with *Python* named *PyLoMon* (***Py****thon-based* ***Lo****g* *File* ***Mon****itor*) in order to use less code and make it more readable.
+
+However, I dropped this plan, because the *SaLoMon* project works quite well and it is still easily enhanceable despite complex code constructs.
+
 [Top](#)
