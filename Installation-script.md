@@ -12,12 +12,12 @@ Now, to install, type one of the following commands, depending on the way you pr
 
 Either as normal user via `sudo` 
 ```
-$ sudo ./install.sh
+$ sudo ./install.sh -i
 ```
 or directly when logged in as **root**:
 
 ```
-# ./install.sh
+# ./install.sh -i
 ```
 
 After installing _SaLoMon_, it can simply be run by typing its name in lowercase (without a trailing `.sh`) followed by the arguments to use. For example:
