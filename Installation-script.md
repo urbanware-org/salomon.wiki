@@ -6,7 +6,7 @@ Details can be found inside the `usage_install.txt` file in the `docs` sub-direc
 
 ## Install
 
-The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If the directory `/usr/local/bin` does not exist, the symbolic link will be created inside `/usr/bin` instead.
+The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If that directory is not part of the path related environment variable, the         symbolic link will be created inside `/usr/bin` instead.
 
 Now, to install, type one of the following commands, depending on the way you prefer.
 
