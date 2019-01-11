@@ -38,9 +38,9 @@ Below are the 16 pre-defined colors mentioned before. Inside the brackets after 
 ### Example 1
 
 Requested result:
-*   Lines containing the term `fail` shall be highlighted red.
-*   Lines containing the term `warn` shall be highlighted yellow.
-*   Lines containing the term `success` shall be highlighted green.
+*   Lines containing the term `fail` shall be highlighted **red**.
+*   Lines containing the term `warn` shall be highlighted **yellow**.
+*   Lines containing the term `success` shall be highlighted **green**.
 
 ```
 lightred    fail
@@ -51,7 +51,7 @@ lightgreen  success
 ### Example 2
 
 Requested result:
-*   Lines containing the term `notice` or `info` shall be highlighted blue.
+*   Lines containing the term `notice` or `info` shall be highlighted **blue**.
 
 ```
 lightblue   notice
@@ -62,7 +62,7 @@ lightblue   info
 
 Requested result:
 
- * Lines containing the term `important` shall be highlighted orange.
+ * Lines containing the term `important` shall be highlighted **orange**.
 
 There is no color name for orange, so it must be given via color code.
 ```
@@ -79,7 +79,7 @@ For example, if you have the following line
 2014-04-02 01:04:34 Warning: At least one process has failed
 ```
 
-with the following color definitions the line will be highlighted in yellow, due to the fact, that the term `warning` is the first one that occurs inside the log line.
+with the following color definitions the line will be highlighted in **yellow**, due to the fact, that the term `warning` is the first one that occurs inside the log line.
 
 ```
 yellow      warning
