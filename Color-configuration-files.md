@@ -20,7 +20,7 @@ Below are the 16 pre-defined colors mentioned before. Inside the brackets after 
 1.  `darkblue` (`navy`, `#000080`)
 1.  `darkpurple` (`purple`, `#800080`)
 1.  `darkcyan` (`teal`, `#008080`)
-1.  `lightgray (`silver`, `#c0c0c0`)
+1.  `lightgray` (`silver`, `#c0c0c0`)
 1.  `darkgray` (`gray`, `#808080`)
 1.  `lightred` (`red`, `#ff0000`)
 1.  `lightgreen` (`lime`, `#00ff00`)
