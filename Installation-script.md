@@ -1,8 +1,4 @@
-This script allows to [install](#install) or [uninstall](#uninstall) the project, which is optional and not necessary in order to use it.
-
-Notice that both processes require **superuser privileges**.
-
-Details can be found inside the `usage_install.txt` file in the `docs` sub-directory of the project.
+This page shows various highlighting examples for color configuration files. These can also be found in the file `log_colors.cfg` inside the `colors` sub-directory.
 
 ## Install
 
