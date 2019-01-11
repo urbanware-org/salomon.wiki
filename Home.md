@@ -28,7 +28,7 @@ In the `docs` sub-directory of the project, there are plain text files containin
 
 ### Color configuration files
 
-Creating own color configuration files for different log files is simple as you can see [here](Color-configuration-files).
+Creating own color configuration files for different log files is simple as you can see on [this page](Color-configuration-files).
 
 [Top](#)
 
@@ -36,7 +36,7 @@ Creating own color configuration files for different log files is simple as you 
 
 Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
 
-Further information can be found inside the file `sample_colors.cfg` located in the `colors` sub-directory.
+Further information can be found on the [color configuration files](Color-configuration-files) page as well as inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png" alt="256-color palette"/>
 
