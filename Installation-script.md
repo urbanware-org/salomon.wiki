@@ -1,4 +1,4 @@
-This script allows to [install](install) or [uninstall](uninstall) the project, which is optional and not necessary in order to use it.
+This script allows to [install](#install) or [uninstall](#uninstall) the project, which is optional and not necessary in order to use it.
 
 Notice that both processes require **superuser privileges**.
 
