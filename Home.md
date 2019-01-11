@@ -16,6 +16,8 @@ You can get started with *SaLoMon* in less than two minutes by reading the [quic
 
 ## Documentation
 
+### Components
+
 Fundamental information about the usage of the components can be found here:
 
 *   Main component (not yet available, see `usage_salomon.txt` instead)
@@ -23,6 +25,10 @@ Fundamental information about the usage of the components can be found here:
 *   [Compatibility script](Compatibility-script)
 
 In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
+
+### Color configuration files
+
+Creating own color configuration files for different log files is simple as you can see [here](Color-configuration-files).
 
 [Top](#)
 
