@@ -1,0 +1,1 @@
+This page shows various highlighting examples for color configuration files. These can also be found in the file `log_colors.cfg` inside the `colors` sub-directory.
