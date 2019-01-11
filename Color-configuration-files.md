@@ -1,4 +1,4 @@
-This page shows various highlighting examples for color configuration files. These can also be found in the file `log_colors.cfg` inside the `colors` sub-directory.
+This page shows various highlighting examples for color configuration files. These can also be found in the file `sample_colors.cfg` inside the `colors` sub-directory.
 
 ## General information
 
@@ -10,14 +10,127 @@ Details about the numbers and the corresponding colors can either be printed on 
 
 ### Pre-defined colors
 
+Below are the 16 pre-defined colors mentioned before. Inside the brackets after the names used by *SaLoMon* are the names according to HTML specification and the corresponding hexadecimal values.
+
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_predef_colors.png" alt="Pre-defined color palette"/>
 
-#  Pre-defined color names:     black               white                    #
-#                               brown               yellow                   #
-#                               darkblue            lightblue                #
-#                               darkcyan            lightcyan                #
-#                               darkgray            lightgray                #
-#                               darkgreen           lightgreen               #
-#                               darkpurple          lightpurple              #
-#                               darkred             lightred                 #
-#                               random                                       #
+1.  `darkred` (`maroon`, `#800000`)
+1.  `darkgreen` (`green`, `#008000`)
+1.  `brown` (`olive`, `#808000`)
+1.  `darkblue` (`navy`, `#000080`)
+1.  `darkpurple` (`purple`, `#800080`)
+1.  `darkcyan` (`teal`, `#008080`)
+1.  `lightgray (`silver`, `#c0c0c0`)
+1.  `darkgray` (`gray`, `#808080`)
+1.  `lightred` (`red`, `#ff0000`)
+1.  `lightgreen` (`lime`, `#00ff00`)
+1.  `yellow` (`yellow`, `#ffff00`)
+1.  `lightblue` (`blue`, `#0000ff`)
+1.  `lightpurple` (`fuchsia`, `#ff00ff`)
+1.  `lightcyan` (`aqua`, `#00ffff`)
+1.  `white` (`white`, `#ffffff`)
+1.  `black` (`black`, `#000000`)
+
+[Top](#)
+
+## Usage examples
+
+### Example 1
+
+Requested result:
+*   Lines containing the term `fail` shall be highlighted red.
+*   Lines containing the term `warn` shall be highlighted yellow.
+*   Lines containing the term `success` shall be highlighted green.
+
+```
+lightred    fail
+yellow      warn
+lightgreen  success
+```
+
+### Example 2
+
+Requested result:
+*   Lines containing the term `notice` or `info` shall be highlighted blue.
+
+```
+lightblue   notice
+lightblue   info
+```
+
+### Example 3
+
+Requested result:
+
+ * Lines containing the term `important` shall be highlighted orange.
+
+There is no color name for orange, so it must be given via color code.
+```
+214         important
+```
+
+### Example 4
+
+Different colors for the same term or different colors for multiple terms in the same line do not cause any errors. However, the colorization depends on the order of the given terms.
+
+For example, if you have the following line
+
+```
+2014-04-02 01:04:34 Warning: At least one process has failed
+```
+
+with the following color definitions the line will be highlighted in yellow, due to the fact, that the term `warning` is the first one that occurs inside the log line.
+
+```
+yellow      warning
+lightred    failed
+lightgray   process
+```
+
+### Example 5
+
+If you want to highlight several words in a row, for example `has failed` in a line like this
+
+```
+2014-04-02 01:04:34 Warning: At least one process has failed
+```
+
+you can do this as follows. Notice that spaces must be escaped using a backslash as enclosing by quotes will not work. Furthermore, the given terms must be directly consecutive.
+
+```
+lightgreen  has\ failed
+```
+
+### Example 6
+
+Another additional way of highlighting lines are the additional formatting options for bold and underlined text.
+
+Notice that terminal emulators must support these options. Among them, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
+
+However, these formatting options do not have any effect on a text-based user interface.
+
+```
+lightred-bold               failed
+yellow-underlined           yellow
+lightgreen-bold-underlined  success
+```
+
+There are also short variants of the formatting options:
+
+```
+lightred-b      failed
+yellow-u        yellow
+lightgreen-b-u  success
+```
+
+### Example 7
+
+It is also possible to use random colors. This feature is only intended for highlighting lines in color, but in the same color. However, it does not make much sense with multiple random-colored terms.
+
+Notice that this only works on terminal emulators which support 256 colors and not on a text-based user interface. Furthermore, formatting options (bold and underlined text) are not available when using random colors.
+
+```
+random      foobar
+```
+
+[Top](#)
