@@ -1,3 +1,11 @@
+# Color configuration files
+
+**Table of contents**
+*   [General information](#general-information)
+*   [Usage examples](#usage-examples)
+
+----
+
 This page shows various highlighting examples for color configuration files. These can also be found in the file `sample_colors.cfg` inside the `colors` sub-directory.
 
 ## General information
