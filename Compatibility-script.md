@@ -1,11 +1,32 @@
-This script checks if _SaLoMon_ will run in the current environment.
+# Compatibility script
+
+**Table of contents**
+*   [Perform check](#perform-check)
+*   [Exit codes](#exit-codes)
+
+----
 
 ## Perform check
 
-Simply run it without any arguments (there are no command-line arguments available anyway).
+To check if *SaLoMon* will work in the current environment, simply run the compatibility check script without any arguments (there are no command-line arguments available anyway) and check the results.
 
 ```
 $ ./compat.sh
 ```
 
-Details can be found inside the `usage_compat.txt` file in the `docs` sub-directory of the project.
+Further information can be found inside the `usage_compat.txt` file in the `docs` sub-directory of the project.
+
+[Top](#)
+
+## Exit codes
+
+If you want to redirect or suppress the standard output, you can evaluate the exit codes of the script as follows:
+
+| Exit code | Result                                                                           |
+| --------- | -------------------------------------------------------------------------------- |
+| 0         | Compatibility check succeeded                                                    |
+| 1         | Either the *Bash* shell is missing or it has not been used to execute the script |
+| 2         | Compatibility check failed                                                       |
+| 3         | Compatibility check succeeded, except for optional tools                         |
+
+[Top](#)
