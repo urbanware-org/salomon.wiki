@@ -1,3 +1,5 @@
+# Quick start guide
+
 This is a short and simple usage example for getting started with _SaLoMon_.
 
 ## Starting situation
