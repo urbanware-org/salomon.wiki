@@ -2,8 +2,8 @@
 
 **Table of contents**
 *   [General information](#general-information)
-*   [Install *SaLoMon*](#install)
-*   [Uninstall *SaLoMon*](#uninstall)
+*   [Install *SaLoMon*](#install-salomon)
+*   [Uninstall *SaLoMon*](#uninstall-salomon)
 
 ----
 
