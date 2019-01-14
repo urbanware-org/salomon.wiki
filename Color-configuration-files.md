@@ -6,8 +6,6 @@
 
 ----
 
-This page shows various highlighting examples for color configuration files. These can also be found in the file `sample_colors.cfg` inside the `colors` sub-directory.
-
 ## General information
 
 The given highlighting terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple terms (consecutive) per rule are supported, see example 6 below for details.
@@ -42,6 +40,8 @@ Below are the 16 pre-defined colors mentioned before. Inside the brackets after 
 [Top](#)
 
 ## Usage examples
+
+These can also be found in the file `sample_colors.cfg` inside the `colors` sub-directory.
 
 ### Example 1
 
