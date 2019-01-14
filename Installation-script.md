@@ -1,10 +1,23 @@
+# Installation script
+
+**Table of contents**
+*   [General information](#general-information)
+*   [Install *SaLoMon*](#install)
+*   [Uninstall *SaLoMon*](#uninstall)
+
+----
+
+## General information
+
 This script allows to [install](#install) or [uninstall](#uninstall) the project, which is optional and not necessary in order to use it.
 
 Notice that both processes require **superuser privileges**.
 
 Details can be found inside the `usage_install.txt` file in the `docs` sub-directory of the project.
 
-## Install
+[Top](#)
+
+## Install *SaLoMon*
 
 The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If that directory is not part of the path related environment variable, the         symbolic link will be created inside `/usr/bin` instead.
 
@@ -28,7 +41,7 @@ $ salomon --help
 
 [Top](#)
 
-## Uninstall
+## Uninstall *SaLoMon*
 
 To uninstall, type one of the following commands, depending on the way you prefer.
 
