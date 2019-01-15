@@ -16,26 +16,28 @@ Details about the numbers and the corresponding colors can either be printed on 
 
 ### Pre-defined colors
 
-Below are the 16 pre-defined colors mentioned before. Inside the brackets after the names used by *SaLoMon* are the names according to HTML specification and the corresponding hexadecimal values.
+Below are the 16 pre-defined colors mentioned before. Inside the brackets after the names used by *SaLoMon* are the names according to HTML specification and the corresponding hexadecimal values. Notice that hexadecimal values are not supported for color configuration.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_predef_colors.png" alt="Pre-defined color palette"/>
 
-1.  `darkred` (`maroon`, `#800000`)
-1.  `darkgreen` (`green`, `#008000`)
-1.  `brown` (`olive`, `#808000`)
-1.  `darkblue` (`navy`, `#000080`)
-1.  `darkpurple` (`purple`, `#800080`)
-1.  `darkcyan` (`teal`, `#008080`)
-1.  `lightgray` (`silver`, `#c0c0c0`)
-1.  `darkgray` (`gray`, `#808080`)
-1.  `lightred` (`red`, `#ff0000`)
-1.  `lightgreen` (`lime`, `#00ff00`)
-1.  `yellow` (`yellow`, `#ffff00`)
-1.  `lightblue` (`blue`, `#0000ff`)
-1.  `lightpurple` (`fuchsia`, `#ff00ff`)
-1.  `lightcyan` (`aqua`, `#00ffff`)
-1.  `white` (`white`, `#ffffff`)
-1.  `black` (`black`, `#000000`)
+| #  | Color name    | HTML spec | Hex code  |
+| -- | ------------- | --------- | --------- |
+| 1  | `darkred`     | `maroon`  | `#800000` |
+| 2  | `darkgreen`   | `green`   | `#008000` |
+| 2  | `brown`       | `olive`   | `#808000` |
+| 4  | `darkblue`    | `navy`    | `#000080` |
+| 5  | `darkpurple`  | `purple`  | `#800080` |
+| 6  | `darkcyan`    | `teal`    | `#008080` |
+| 7  | `lightgray`   | `silver`  | `#c0c0c0` |
+| 8  | `darkgray`    | `gray`    | `#808080` |
+| 9  | `lightred`    | `red`     | `#ff0000` |
+| 10 | `lightgreen`  | `lime`    | `#00ff00` |
+| 11 | `yellow`      | `yellow`  | `#ffff00` |
+| 12 | `lightblue`   | `blue`    | `#0000ff` |
+| 13 | `lightpurple` | `fuchsia` | `#ff00ff` |
+| 14 | `lightcyan`   | `aqua`    | `#00ffff` |
+| 15 | `white`       | `white`   | `#ffffff` |
+| 16 | `black`       | `black`   | `#000000` |
 
 [Top](#)
 
