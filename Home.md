@@ -55,6 +55,6 @@ Further information can be found on the [color configuration files](Color-config
 
 During this realization I thought about rewriting the project with *Python* named *PyLoMon* (***Py****thon-based* ***Lo****g* *File* ***Mon****itor*) in order to use less code and make it more readable.
 
-However, I dropped this plan, because the *SaLoMon* project works quite well and it is still easily enhanceable despite complex code constructs.
+However, I dropped this plan (for now), because the *SaLoMon* project works quite well and it is still easily enhanceable despite complex code constructs.
 
 [Top](#)
