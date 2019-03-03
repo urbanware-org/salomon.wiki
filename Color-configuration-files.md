@@ -108,7 +108,7 @@ If you want to highlight several words in a row, for example `has failed` in a l
 you can do this as follows. Notice that spaces must be escaped using a backslash as enclosing by quotes will not work. Furthermore, the given terms must be directly consecutive.
 
 ```
-lightgreen  has\ failed
+lightred    has\ failed
 ```
 
 ### Example 6
