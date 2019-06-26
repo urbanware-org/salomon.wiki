@@ -10,7 +10,7 @@
 
 The given highlighting terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple terms (consecutive) per rule are supported, see example 6 below for details.
 
-You can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png). Notice that when using a text-based user interface you can only use the mentioned pre-defined colors.
+You can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based interface (`tty`) you can only use the mentioned pre-defined colors.
 
 Details about the numbers and the corresponding colors can either be printed on the shell by running *SaLoMon* with the `--color-table` command-line argument.
 
@@ -117,7 +117,7 @@ Another additional way of highlighting lines are the additional formatting optio
 
 Notice that terminal emulators must support these options. Among them, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
 
-However, these formatting options do not have any effect on a text-based user interface.
+However, these formatting options do not have any effect on a pure text-based interface (`tty`).
 
 ```
 lightred-bold               failed
@@ -135,9 +135,9 @@ lightgreen-b-u  success
 
 ### Example 7
 
-It is also possible to use random colors. This feature is only intended for highlighting lines in color, but in the same color. However, it does not make much sense with multiple random-colored terms.
+It is also possible to use random colors. This feature is only intended for highlighting corresponding lines in different colors. However, this does not make much sense with multiple random-colored terms.
 
-Notice that this only works on terminal emulators which support 256 colors and not on a text-based user interface. Furthermore, formatting options (bold and underlined text) are not available when using random colors.
+Notice that this only works on terminal emulators which support 256 colors and not on a pure text-based interface (`tty`). Furthermore, the formatting options for bold and underlined text are not available when using random colors.
 
 ```
 random      foobar
