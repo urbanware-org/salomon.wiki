@@ -10,13 +10,13 @@
 
 The given highlighting terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple terms (consecutive) per rule are supported, see example 6 below for details.
 
-You can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based interface (`tty`) you can only use the mentioned pre-defined colors.
+You can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based interface (`tty`) you can only use the 16 pre-defined colors.
 
 Details about the numbers and the corresponding colors can either be printed on the shell by running *SaLoMon* with the `--color-table` command-line argument.
 
 ### Pre-defined colors
 
-Below are the 16 pre-defined colors mentioned before. Inside the brackets after the names used by *SaLoMon* are the names according to HTML specification and the corresponding hexadecimal values. Notice that hexadecimal values are not supported for color configuration.
+Below are the 16 pre-defined colors mentioned above. Inside the brackets after the names used by *SaLoMon* are the names according to HTML specification and the corresponding hexadecimal values. Notice that hexadecimal values are not supported for color configuration.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_predef_colors.png" alt="Pre-defined color palette"/>
 
