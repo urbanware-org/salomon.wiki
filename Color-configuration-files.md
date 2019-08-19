@@ -16,7 +16,7 @@ Details about the numbers and the corresponding colors can either be printed on 
 
 ### Pre-defined colors
 
-Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes and are not supported for color configuration.
+Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes and not supported for color configuration.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_predef_colors.png" alt="Pre-defined color palette"/>
 
