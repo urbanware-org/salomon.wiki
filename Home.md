@@ -51,7 +51,7 @@ Further information can be found on the [color configuration files](Color-config
 
 ### *PyLoMon* project
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="SaLoMon logo" align="left"/>When I started developing *SaLoMon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="PyLoMon logo" height="48px" width="48px" align="left"/>When I started developing *SaLoMon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
 
 During this realization I thought about rewriting the project with *Python* named *PyLoMon* (***Py****thon-based* ***Lo****g* *File* ***Mon****itor*) in order to use less code and make it more readable.
 
