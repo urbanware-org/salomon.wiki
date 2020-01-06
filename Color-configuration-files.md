@@ -12,7 +12,7 @@ The given highlighting terms will be processed case-insensitive and must neither
 
 You can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based interface (`tty`) you can only use the 16 pre-defined colors.
 
-Details about the numbers and the corresponding colors can either be printed on the shell by running *SaLoMon* with the `--color-table` command-line argument.
+Details about the numbers and the corresponding colors can either be printed on the shell by running *Salomon* with the `--color-table` command-line argument.
 
 ### Pre-defined colors
 
