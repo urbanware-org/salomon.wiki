@@ -8,7 +8,7 @@
 
 ## Perform check
 
-To check if *SaLoMon* will work in the current environment, simply run the compatibility check script without any arguments (there are no command-line arguments available anyway) and check the results.
+To check if *Salomon* will work in the current environment, simply run the compatibility check script without any arguments (there are no command-line arguments available anyway) and check the results.
 
 ```
 $ ./compat.sh
