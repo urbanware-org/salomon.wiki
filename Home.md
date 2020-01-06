@@ -1,4 +1,4 @@
-# ***Salomon*** <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/icons/salomon_256x256.png" alt="SaLoMon logo" height="48px" width="48px" align="right"/>
+# ***Salomon*** <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/icons/salomon_256x256.png" alt="Salomon logo" height="48px" width="48px" align="right"/>
 
 **Table of contents**
 *   [Quick start](#quick-start)
