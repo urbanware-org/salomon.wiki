@@ -1,4 +1,4 @@
-# ***SaLoMon*** <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/icons/salomon_256x256.png" alt="SaLoMon logo" height="48px" width="48px" align="right"/>
+# ***Salomon*** <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/icons/salomon_256x256.png" alt="SaLoMon logo" height="48px" width="48px" align="right"/>
 
 **Table of contents**
 *   [Quick start](#quick-start)
@@ -10,7 +10,7 @@
 
 ## Quick start
 
-You can get started with *SaLoMon* in less than two minutes by reading the [quick start guide](Quick-start).
+You can get started with *Salomon* in less than two minutes by reading the [quick start guide](Quick-start).
 
 [Top](#)
 
@@ -34,7 +34,7 @@ Creating own color configuration files for different log files is simple as you 
 
 ## Palette for 256 colors
 
-Since *SaLoMon* version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
+Since *Salomon* version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
 
 Further information can be found on the [color configuration files](Color-configuration-files) page as well as inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
@@ -46,15 +46,15 @@ Further information can be found on the [color configuration files](Color-config
 
 ### Miscellaneous
 
-*   The project name is an abbreviation for ***Sa****ne* ***Lo****g* *File* ***Mon****itor*.
-*   The first version uploaded on *GitHub* was *SaLoMon* 1.6.2 built on April 30<sup>th</sup>, 2015.
+*   The project name is an abbreviation for ***Sa****ne* ***lo****g* *File* ***mon****itor*.
+*   The first version uploaded on *GitHub* was *Salomon* 1.6.2 built on April 30<sup>th</sup>, 2015.
 
 ### *PyLoMon* project
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="PyLoMon logo" height="48px" width="48px" align="left"/>When I started developing *SaLoMon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="PyLoMon logo" height="48px" width="48px" align="left"/>When I started developing *Salomon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
 
 During this realization I thought about rewriting the project with *Python* named *PyLoMon* (***Py****thon-based* ***Lo****g* *File* ***Mon****itor*) in order to use less code and make it more readable.
 
-However, I dropped this plan (for now), because the *SaLoMon* project works quite well and it is still easily enhanceable despite complex code constructs.
+However, I dropped this plan (for now), because the *Salomon* project works quite well and it is still easily enhanceable despite complex code constructs.
 
 [Top](#)
