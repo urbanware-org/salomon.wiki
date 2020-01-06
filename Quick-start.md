@@ -1,6 +1,6 @@
 # Quick start guide
 
-This is a short and simple usage example for getting started with _SaLoMon_.
+This is a short and simple usage example for getting started with *Salomon*.
 
 ## Starting situation
 
@@ -48,7 +48,7 @@ yellow          warn
 
 Save it as `log_colors.cfg` into the `colors` sub-directory.
 
-## Run _SaLoMon_
+## Run *Salomon*
 
 Now, you can simply execute the following command
 
