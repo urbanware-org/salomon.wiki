@@ -2,8 +2,8 @@
 
 **Table of contents**
 *   [General information](#general-information)
-*   [Install *SaLoMon*](#install-salomon)
-*   [Uninstall *SaLoMon*](#uninstall-salomon)
+*   [Install *Salomon*](#install-salomon)
+*   [Uninstall *Salomon*](#uninstall-salomon)
 
 ----
 
@@ -17,7 +17,7 @@ Details can be found inside the `usage_install.txt` file in the `docs` sub-direc
 
 [Top](#)
 
-## Install *SaLoMon*
+## Install *Salomon*
 
 The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If that directory is not part of the path related environment variable, the symbolic link will be created inside `/usr/bin` instead.
 
@@ -41,7 +41,7 @@ $ salomon --help
 
 [Top](#)
 
-## Uninstall *SaLoMon*
+## Uninstall *Salomon*
 
 To uninstall, type one of the following commands, depending on the way you prefer.
 
