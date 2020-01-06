@@ -33,7 +33,7 @@ or directly when logged in as **root**:
 # ./install.sh -i
 ```
 
-After installing _SaLoMon_, it can simply be run by typing its name in lowercase (without a trailing `.sh`) followed by the arguments to use. For example:
+After installing *Salomon*, it can simply be run by typing its name in lowercase (without a trailing `.sh`) followed by the arguments to use. For example:
 
 ```
 $ salomon --help
