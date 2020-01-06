@@ -46,7 +46,7 @@ Further information can be found on the [color configuration files](Color-config
 
 ### Miscellaneous
 
-*   The project name is an abbreviation for ***Sa****ne* ***lo****g* *File* ***mon****itor*.
+*   The project name is an abbreviation for ***Sa****ne* ***lo****g* *file* ***mon****itor*.
 *   The first version uploaded on *GitHub* was *Salomon* 1.6.2 built on April 30<sup>th</sup>, 2015.
 
 ### *PyLoMon* project
