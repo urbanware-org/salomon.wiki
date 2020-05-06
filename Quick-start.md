@@ -53,13 +53,13 @@ Save it as `log_colors.cfg` into the `colors` sub-directory.
 Now, you can simply execute the following command
 
 ```bash
-$ ./salomon.sh --analyze --color-file log_colors.cfg --input-file samples/foobar.log
+./salomon.sh --analyze --color-file log_colors.cfg --input-file samples/foobar.log
 ```
 
 or alternatively the short form
 
 ```bash
-$ ./salomon.sh --analyze -c log_colors.cfg -i samples/foobar.log
+./salomon.sh --analyze -c log_colors.cfg -i samples/foobar.log
 ```
 
 to get the requested result:
