@@ -11,7 +11,7 @@
 To check if *Salomon* will work in the current environment, simply run the compatibility check script without any arguments (there are no command-line arguments available anyway) and check the results.
 
 ```
-$ ./compat.sh
+./compat.sh
 ```
 
 Further information can be found inside the `usage_compat.txt` file in the `docs` sub-directory of the project.
