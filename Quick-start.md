@@ -53,11 +53,17 @@ Save it as `log_colors.cfg` into the `colors` sub-directory.
 Now, you can simply execute the following command
 
 ```bash
-$ ./salomon.sh -a analyze -c log_colors.cfg -i samples/foobar.log
+$ ./salomon.sh --analyze --color-file log_colors.cfg --input-file samples/foobar.log
+```
+
+or alternatively the short form
+
+```bash
+$ ./salomon.sh --analyze -c log_colors.cfg -i samples/foobar.log
 ```
 
 to get the requested result:
 
 ![Salomon output](https://github.com/urbanware-org/salomon/blob/master/wiki/salomon_output_wide.png)
 
-The `analyze` mode used above will simply output the log file as it is when executing the command. If you want to follow the log file contents to instantly see when there are new entries, you may use the `monitor` mode instead.
+The **analyze mode** (`--analyze`) used above will simply output the log file as it is when executing the command. If you want to follow the log file contents to instantly see when there are new entries, you may use the **monitor mode** (`--monitor`) instead.
