@@ -25,18 +25,18 @@ Now, to install, type one of the following commands, depending on the way you pr
 
 Either as normal user via `sudo` 
 ```
-$ sudo ./install.sh -i
+sudo ./install.sh -i
 ```
 or directly when logged in as **root**:
 
 ```
-# ./install.sh -i
+./install.sh -i
 ```
 
 After installing *Salomon*, it can simply be run by typing its name in lowercase (without a trailing `.sh`) followed by the arguments to use. For example:
 
 ```
-$ salomon --help
+salomon --help
 ```
 
 [Top](#)
@@ -47,12 +47,12 @@ To uninstall, type one of the following commands, depending on the way you prefe
 
 Either as normal user via `sudo` 
 ```
-$ sudo ./install.sh -u
+sudo ./install.sh -u
 ```
 or directly when logged in as **root**:
 
 ```
-# ./install.sh -u
+./install.sh -u
 ```
 
 [Top](#)
