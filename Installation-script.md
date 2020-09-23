@@ -9,7 +9,7 @@
 
 ## General information
 
-This script allows to [install](#install-salomon) or [uninstall](#uninstall-salomon) the project, which is optional and not necessary in order to use it.
+This script allows to [install](#install-salomon) or [uninstall](#uninstall-salomon) the project, which is optional and not mandatory in order to use it.
 
 Notice that both processes require **superuser privileges**.
 
