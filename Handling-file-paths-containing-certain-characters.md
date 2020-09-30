@@ -1,4 +1,4 @@
-# Handling paths containing certain characters
+# Handling file paths containing certain characters
 
 **Table of contents**
 *   [General information](#general-information)
