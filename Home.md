@@ -4,7 +4,7 @@
 *   [Quick start](#quick-start)
 *   [Documentation and usage information](#documentation-and-usage-information)
     * [Components](#components)
-    * [Color config files](#color-config-files)
+    * [Color configuration files](#color-configuration-files)
 *   [Palette for 256 colors](#palette-for-256-colors)
 *   [Useless facts](#useless-facts)
 
