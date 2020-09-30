@@ -1,5 +1,13 @@
 # Processing input files
 
+**Table of contents**
+*   [Relevant keystrokes](#relevant-keystrokes)
+*   [Monitoring files](#monitoring-files)
+*   [Analyzing files](#analyzing-files)
+*   [Multiple input files](#multiple-input-files)
+*   [Merging multiple input files](#merging-multiple-input-files)
+
+
 ----
 
 ## Relevant keystrokes
@@ -54,7 +62,7 @@ Notice that the argument `-i` is required for each file given.
 
 [Top](#)
 
-## Merging input files
+## Merging multiple input files
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/merge.png" alt="Merge sign" align="right"/>When analyzing multiple input files, they are processed one after another by default.
 
