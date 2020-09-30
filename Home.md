@@ -24,7 +24,7 @@ Detailed information about the usage of the components can be found below.
 
 *   Managing [color configuration files](Color-configuration-files)
 *   [Colorizing and highlighting certain lines](https://github.com/urbanware-org/salomon/wiki/Colorizing-and-highlighting-certain-lines)
-*   [Processing input files](https://github.com/urbanware-org/salomon/wiki/Processing-input-files)
+*   [Processing input files](https://github.com/urbanware-org/salomon/wiki/Processing-input-files) (analyze and monitor files)
 *   [Handling file paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/Handling-file-paths-containing-certain-characters)
 *   Using [interactive dialogs](https://github.com/urbanware-org/salomon/wiki/Interactive-dialogs)
 
