@@ -50,6 +50,8 @@ For example, to monitor the files `/var/log/foo.log` and `/var/log/bar.log` usin
 ./salomon.sh -a monitor -i /var/log/foo.log -i /var/log/bar.log -c foo_colors.cfg
 ```
 
+Notice that the argument `-i` is required for each file given.
+
 [Top](#)
 
 ## Merging input files
