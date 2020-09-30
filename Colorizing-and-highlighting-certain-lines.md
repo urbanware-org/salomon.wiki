@@ -1,4 +1,4 @@
-# Colorize and highlight certain lines
+# Colorizing and highlighting certain lines
 
 **Table of contents**
 *   [Color config files](#color-config-files)
