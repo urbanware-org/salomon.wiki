@@ -71,7 +71,7 @@ However, in some cases it is useful to be able to merge several log files of the
 This can simply be done using the `--merge` argument. For example:
 
 ```
-./salomon.sh -a monitor -i /var/log/maillog_1.log -i /var/log/maillog_2.log -c foo_colors.cfg --merge
+./salomon.sh -a monitor -i /var/log/maillog_1.log -i /var/log/maillog_2.log -i /var/log/maillog_3.log -c foo_colors.cfg --merge
 ```
 
 When using `--merge` with monitoring mode, it simply hides the file separators inside the output.
