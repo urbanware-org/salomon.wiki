@@ -20,7 +20,9 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 Fundamental information about the usage of the components can be found here:
 
-*   Main component (not yet available, see `usage_salomon.txt` instead)
+*   Main component
+    * [Colorize and highlight certain lines](https://github.com/urbanware-org/salomon/wiki/Colorize-and-highlight-certain-lines)
+    * [File paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/File-paths-containing-certain-characters)
 *   [Installation script](Installation-script)
 *   [Compatibility script](Compatibility-script)
 
