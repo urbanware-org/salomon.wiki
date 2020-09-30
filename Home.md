@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Quick start](#quick-start)
-*   [Documentation](#documentation-and-usage-information)
+*   [Documentation and usage information](#documentation-and-usage-information)
     * [Components](#components)
     * [Color config files](#color-config-files)
 *   [Palette for 256 colors](#palette-for-256-colors)
@@ -20,7 +20,7 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 ### Components
 
-Fundamental information about the usage of the components can be found below.
+Detailed information about the usage of the components can be found below.
 
 #### Main component `salomon.sh`
 
@@ -34,7 +34,7 @@ Fundamental information about the usage of the components can be found below.
 
 #### Documentation files
 
-In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
+In the `docs` sub-directory of the project, there are plain text files also containing a detailed documentation for each component with further information and usage examples.
 
 ### Color configuration files
 
