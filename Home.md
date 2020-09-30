@@ -3,8 +3,6 @@
 **Table of contents**
 *   [Quick start](#quick-start)
 *   [Documentation and usage information](#documentation-and-usage-information)
-    * [Components](#components)
-    * [Color configuration files](#color-configuration-files)
 *   [Palette for 256 colors](#palette-for-256-colors)
 *   [Useless facts](#useless-facts)
 
@@ -24,6 +22,7 @@ Detailed information about the usage of the components can be found below.
 
 #### Main component `salomon.sh`
 
+*   [Color configuration files](Color-configuration-files).
 *   [Colorize and highlight certain lines](https://github.com/urbanware-org/salomon/wiki/Colorize-and-highlight-certain-lines)
 *   [File paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/File-paths-containing-certain-characters)
 
@@ -38,7 +37,7 @@ In the `docs` sub-directory of the project, there are plain text files also cont
 
 ### Color configuration files
 
-Creating own color configuration files for different log files is simple as you can see on [this page](Color-configuration-files).
+
 
 [Top](#)
 
