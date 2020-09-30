@@ -60,7 +60,7 @@ Notice that the argument `-i` is required for each file given.
 
 However, in some cases it is useful to be able to merge several log files of the same type (e.g. mail logs) into one, especially when working with timestamps.
 
-For example:
+This can simply be done using the `--merge` argument. For example:
 
 ```
 ./salomon.sh -a monitor -i /var/log/maillog_1.log -i /var/log/maillog_2.log -c foo_colors.cfg --merge
