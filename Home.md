@@ -22,8 +22,6 @@ Detailed information about the usage of the components can be found below.
 
 #### Main component `salomon.sh`
 
-Sections (sorted alphabetically):
-
 *   Managing [color configuration files](Color-configuration-files)
 *   [Colorizing and highlighting certain lines](https://github.com/urbanware-org/salomon/wiki/Colorizing-and-highlighting-certain-lines)
 *   [Processing input files](https://github.com/urbanware-org/salomon/wiki/Processing-input-files)
