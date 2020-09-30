@@ -24,7 +24,7 @@ Detailed information about the usage of the components can be found below.
 
 *   [Color configuration files](Color-configuration-files)
 *   [Colorize and highlight certain lines](https://github.com/urbanware-org/salomon/wiki/Colorize-and-highlight-certain-lines)
-*   [File paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/File-paths-containing-certain-characters)
+*   [Handling file paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/Handling-file-paths-containing-certain-characters)
 
 #### Additional components
 
