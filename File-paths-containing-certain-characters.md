@@ -1,7 +1,7 @@
 # File paths containing certain characters
 
 **Table of contents**
-*   [Color config files](#general-information)
+*   [General information](#general-information)
 *   [Examples](#examples)
     * [Whitespaces](#whitespaces)
     * [Quotation marks](#quotation-marks)
