@@ -64,7 +64,7 @@ Notice that the argument `-i` is required for each file given.
 
 ## Merging multiple input files
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/merge.png" alt="Merge sign" align="right"/>When analyzing multiple input files, they are processed one after another by default.
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/merge.png" alt="Merge sign" height="86" width="86px" align="right"/>When analyzing multiple input files, they are processed one after another by default.
 
 However, in some cases it is useful to be able to merge several log files of the same type (e.g. mail logs) into one, especially when working with timestamps.
 
