@@ -25,36 +25,36 @@ Below you can find a few examples of escaped characters.
 
 Single space
 
-*   File path:  `/tmp/server mails.log`
-*   Escaped:    `/tmp/server\ mails.log`
+*   File path:  `/home/johndoe/server mails.log`
+*   Escaped:    `/home/johndoe/server\ mails.log`
 
 Multiple spaces
 
-*   File path:  `/tmp/server user logins.log`
-*   Escaped:    `/tmp/server\ user\ logins.log`
+*   File path:  `/home/johndoe/server user logins.log`
+*   Escaped:    `/home/johndoe/server\ user\ logins.log`
 
 Multiple spaces (consecutively)
 
-*   File path:  `/tmp/server   user logins.log`
-*   Escaped:    `/tmp/server\ \ \ user\ logins.log`
+*   File path:  `/home/johndoe/server   user logins.log`
+*   Escaped:    `/home/johndoe/server\ \ \ user\ logins.log`
 
 ### Quotation marks
 
 Single quotes
 
-*   File path:  `/tmp/output of 'tail'.log`
-*   Escaped:    `/tmp/output\ of\ \'tail\'.log`
+*   File path:  `/home/johndoe/output of 'tail'.log`
+*   Escaped:    `/home/johndoe/output\ of\ \'tail\'.log`
 
 Double quotes:
 
-*   File path:  `/tmp/output of "tail".log`
-*   Escaped:    `/tmp/output\ of\ \"tail\".log`
+*   File path:  `/home/johndoe/output of "tail".log`
+*   Escaped:    `/home/johndoe/output\ of\ \"tail\".log`
 
 ### Backslashes
 
 Most unlikely, but just in case:
 
-*   File path:  `/tmp/foo\bar.log`
-*   Escaped:    `/tmp/foo\\bar.log`
+*   File path:  `/home/johndoe/foo\bar.log`
+*   Escaped:    `/home/johndoe/foo\\bar.log`
 
 [Top](#)
