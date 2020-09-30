@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Quick start](#quick-start)
-*   [Documentation](#documentation)
+*   [Documentation](#documentation-and-usage)
 *   [Palette for 256 colors](#palette-for-256-colors)
 *   [Useless facts](#useless-facts)
 
@@ -14,11 +14,11 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 [Top](#)
 
-## Documentation
+## Documentation and usage
 
 ### Components
 
-Fundamental information about the usage of the components can be found here:
+Fundamental information about the usage of the components can be found below.
 
 #### Main component `salomon.sh`
 
@@ -30,7 +30,7 @@ Fundamental information about the usage of the components can be found here:
 *   [Installation script](Installation-script) `install.sh`
 *   [Compatibility script](Compatibility-script) `compat.sh`
 
-#### Documentation
+#### Documentation files
 
 In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
 
