@@ -2,7 +2,9 @@
 
 **Table of contents**
 *   [Quick start](#quick-start)
-*   [Documentation](#documentation-and-usage)
+*   [Documentation](#documentation-and-usage-information)
+    * [Components](#components)
+    * [Color config files](#color-config-files)
 *   [Palette for 256 colors](#palette-for-256-colors)
 *   [Useless facts](#useless-facts)
 
@@ -14,7 +16,7 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 [Top](#)
 
-## Documentation and usage
+## Documentation and usage information
 
 ### Components
 
