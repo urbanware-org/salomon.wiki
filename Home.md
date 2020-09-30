@@ -22,7 +22,7 @@ Detailed information about the usage of the components can be found below.
 
 #### Main component `salomon.sh`
 
-*   [Color configuration files](Color-configuration-files)
+*   Managing [color configuration files](Color-configuration-files)
 *   [Colorizing and highlighting certain lines](https://github.com/urbanware-org/salomon/wiki/Colorizing-and-highlighting-certain-lines)
 *   [Handling file paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/Handling-file-paths-containing-certain-characters)
 
