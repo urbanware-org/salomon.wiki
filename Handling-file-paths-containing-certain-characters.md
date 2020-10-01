@@ -26,8 +26,8 @@ Below you can find a few examples of escaped characters.
 | Type                            | File path                                | Escaped                                      |
 | :------------------------------ | :--------------------------------------- | :------------------------------------------- |
 | Single space                    | `/home/johndoe/server mails.log`         | `/home/johndoe/server\ mails.log`            |
-| Multiple spaces                 | `/home/johndoe/server user logins.log`   | `/home/johndoe/server\ user\ logins.log`     |
-| Multiple spaces (consecutively) | `/home/johndoe/server   user logins.log` | `/home/johndoe/server\ \ \ user\ logins.log` |
+| Multiple spaces          | `/home/johndoe/server user logins.log`   | `/home/johndoe/server\ user\ logins.log`     |
+| Multiple (consecutively) | `/home/johndoe/server   user logins.log` | `/home/johndoe/server\ \ \ user\ logins.log` |
 
 
 
