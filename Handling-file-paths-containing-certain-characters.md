@@ -25,28 +25,26 @@ Below you can find a few examples of escaped characters.
 
 
 
-| File path                                | Escaped                                      |
-| :--------------------------------------- | :------------------------------------------- |
-| `/home/johndoe/server mails.log`       (single space)  | `/home/johndoe/server\ mails.log`            |
-| `/home/johndoe/server user logins.log` (multiple spaces)  | `/home/johndoe/server\ user\ logins.log`     |
-| `/home/johndoe/server   user logins.log` (multiple consecutively)| `/home/johndoe/server\ \ \ user\ logins.log` |
-
-
-
+| File path                                                         | Escaped                                      |
+| :---------------------------------------------------------------- | :------------------------------------------- |
+| `/home/johndoe/server mails.log`       (single space)             | `/home/johndoe/server\ mails.log`            |
+| `/home/johndoe/server user logins.log` (multiple spaces)          | `/home/johndoe/server\ user\ logins.log`     |
+| `/home/johndoe/server   user logins.log` (multiple consecutively) | `/home/johndoe/server\ \ \ user\ logins.log` |
 
 ### Quotation marks
 
-| File path                                | Escaped                                      |
-| :--------------------------------------- | :------------------------------------------- |
-| `/home/johndoe/output of 'tail'.log`       (single quotes)  | `/home/johndoe/output\ of\ \'tail\'.log`           |
-| ``/home/johndoe/output of "tail".log` (double quotes)  | ``/home/johndoe/output\ of\ \"tail\".log`     |
+| File path                                             | Escaped                                  |
+| :---------------------------------------------------- | :--------------------------------------- |
+| `/home/johndoe/output of 'tail'.log` (single quotes)  | `/home/johndoe/output\ of\ \'tail\'.log` |
+| `/home/johndoe/output of "tail".log` (double quotes)  | `/home/johndoe/output\ of\ \"tail\".log` |
 
 
 ### Backslashes
 
 Most unlikely, but just in case:
 
-*   File path:  `/home/johndoe/foo\bar.log`
-*   Escaped:    `/home/johndoe/foo\\bar.log`
+| File path                    | Escaped                      |
+| :----------------------------| :--------------------------- |
+| `/home/johndoe/foo\bar.log`  | `/home/johndoe/foo\\bar.log` |
 
 [Top](#)
