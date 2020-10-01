@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [General information](#general-information)
+
 *   [Escaping whitespaces](#escaping-whitespaces)
 *   [Escaping quotation marks](#escaping-quotation-marks)
 *   [Escaping backslashes](#escaping-backslashes)
@@ -17,6 +18,8 @@ Escaping also applies to special characters such as quotes or backslashes inside
 Below you can find a few examples of escaped characters.
 
 [Top](#)
+
+## Escaping certain characters
 
 ## Escaping whitespaces
 
