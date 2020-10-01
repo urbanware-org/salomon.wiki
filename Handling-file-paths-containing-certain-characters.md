@@ -31,25 +31,16 @@ Below you can find a few examples of escaped characters.
 | `/home/johndoe/server user logins.log` (multiple spaces)  | `/home/johndoe/server\ user\ logins.log`     |
 | `/home/johndoe/server   user logins.log` (multiple consecutively)| `/home/johndoe/server\ \ \ user\ logins.log` |
 
-| Type                            | File path                                | Escaped                                      |
-| :------------------------------ | :--------------------------------------- | :------------------------------------------- |
-| Single space                    | `/home/johndoe/server mails.log`         | `/home/johndoe/server\ mails.log`            |
-| Multiple spaces          | `/home/johndoe/server user logins.log`   | `/home/johndoe/server\ user\ logins.log`     |
-| Multiple (consecutively) | `/home/johndoe/server   user logins.log` | `/home/johndoe/server\ \ \ user\ logins.log` |
 
 
 
 ### Quotation marks
 
-**Single quotes**
+| File path                                | Escaped                                      |
+| :--------------------------------------- | :------------------------------------------- |
+| `/home/johndoe/output of 'tail'.log`       (single quotes)  | `/home/johndoe/output\ of\ \'tail\'.log`           |
+| ``/home/johndoe/output of "tail".log` (double quotes)  | ``/home/johndoe/output\ of\ \"tail\".log`     |
 
-*   File path:  `/home/johndoe/output of 'tail'.log`
-*   Escaped:    `/home/johndoe/output\ of\ \'tail\'.log`
-
-**Double quotes**
-
-*   File path:  `/home/johndoe/output of "tail".log`
-*   Escaped:    `/home/johndoe/output\ of\ \"tail\".log`
 
 ### Backslashes
 
