@@ -3,9 +3,9 @@
 **Table of contents**
 *   [General information](#general-information)
 *   [Escaping certain characters](#escaping-certain-characters)
-    *   [Escaping whitespaces](#escaping-whitespaces)
-    *   [Escaping quotation marks](#escaping-quotation-marks)
-    *   [Escaping backslashes](#escaping-backslashes)
+    *   [Whitespaces](#whitespaces)
+    *   [Quotation marks](#quotation-marks)
+    *   [Backslashes](#backslashes)
 
 ----
 
@@ -21,7 +21,7 @@ Below you can find a few examples of escaped characters.
 
 ## Escaping certain characters
 
-## Escaping whitespaces
+### Whitespaces
 
 #### Single space
 
@@ -38,9 +38,7 @@ Below you can find a few examples of escaped characters.
 *   File path:  `/home/johndoe/server   user logins.log`
 *   Escaped:    `/home/johndoe/server\ \ \ user\ logins.log`
 
-[Top](#)
-
-## Escaping quotation marks
+### Quotation marks
 
 #### Single quotes
 
@@ -52,9 +50,7 @@ Below you can find a few examples of escaped characters.
 *   File path:  `/home/johndoe/output of "tail".log`
 *   Escaped:    `/home/johndoe/output\ of\ \"tail\".log`
 
-[Top](#)
-
-## Escaping backslashes
+### Backslashes
 
 Most unlikely, but just in case:
 
