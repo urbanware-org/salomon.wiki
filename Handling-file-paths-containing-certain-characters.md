@@ -23,19 +23,19 @@ Below you can find a few examples of escaped characters.
 
 ### Whitespaces
 
-#### Single space
+Single space:
 
 | File path                                | Escaped                                      |
 | :--------------------------------------- | :------------------------------------------- |
 | `/home/johndoe/server mails.log`         | `/home/johndoe/server\ mails.log`            |
 
-#### Multiple spaces
+Multiple spaces:
 
 | File path                                | Escaped                                      |
 | :--------------------------------------- | :------------------------------------------- |
 | `/home/johndoe/server user logins.log`   | `/home/johndoe/server\ user\ logins.log`     |
 
-#### Multiple consecutive spaces
+Multiple consecutive spaces:
 
 | File path                                | Escaped                                      |
 | :--------------------------------------- | :------------------------------------------- |
@@ -43,10 +43,17 @@ Below you can find a few examples of escaped characters.
 
 ### Quotation marks
 
-| File path                                             | Escaped                                  |
-| :---------------------------------------------------- | :--------------------------------------- |
-| `/home/johndoe/output of 'tail'.log` (single quotes)  | `/home/johndoe/output\ of\ \'tail\'.log` |
-| `/home/johndoe/output of "tail".log` (double quotes)  | `/home/johndoe/output\ of\ \"tail\".log` |
+Single quotes:
+
+| File path                            | Escaped                                  |
+| :------------------------------------| :--------------------------------------- |
+| `/home/johndoe/output of 'tail'.log` | `/home/johndoe/output\ of\ \'tail\'.log` |
+
+Double quotes:
+
+| File path                            | Escaped                                  |
+| :------------------------------------| :--------------------------------------- |
+| `/home/johndoe/output of "tail".log` | `/home/johndoe/output\ of\ \"tail\".log` |
 
 
 ### Backslashes
