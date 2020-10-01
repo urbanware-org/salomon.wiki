@@ -21,38 +21,21 @@ Below you can find a few examples of escaped characters.
 
 ## Escaping certain characters
 
-### Whitespaces
+Each of those characters must be escaped using a backslash (`\`) which also applies to consecutive ones.
 
-Single space:
+### Whitespaces
 
 | File path                                | Escaped                                      |
 | :--------------------------------------- | :------------------------------------------- |
 | `/home/johndoe/server mails.log`         | `/home/johndoe/server\ mails.log`            |
-
-Multiple spaces:
-
-| File path                                | Escaped                                      |
-| :--------------------------------------- | :------------------------------------------- |
 | `/home/johndoe/server user logins.log`   | `/home/johndoe/server\ user\ logins.log`     |
-
-Multiple consecutive spaces:
-
-| File path                                | Escaped                                      |
-| :--------------------------------------- | :------------------------------------------- |
 | `/home/johndoe/server ​ ​ user logins.log` | `/home/johndoe/server\ \ \ user\ logins.log` |
 
 ### Quotation marks
 
-Single quotes:
-
 | File path                            | Escaped                                  |
 | :------------------------------------| :--------------------------------------- |
 | `/home/johndoe/output of 'tail'.log` | `/home/johndoe/output\ of\ \'tail\'.log` |
-
-Double quotes:
-
-| File path                            | Escaped                                  |
-| :------------------------------------| :--------------------------------------- |
 | `/home/johndoe/output of "tail".log` | `/home/johndoe/output\ of\ \"tail\".log` |
 
 
