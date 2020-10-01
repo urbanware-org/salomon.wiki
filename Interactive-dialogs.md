@@ -1,6 +1,6 @@
 # Interactive dialogs
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_dialog_inputfile.png" alt="Salomon interactive dialog" align="right"/>Since version 1.9.0 you can use interactive dialogs instead of or in combination with command-line arguments by giving either the `--dialogs` or `--interactive` argument:
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_dialog_inputfile.png" alt="Salomon interactive dialog" align="right"/>You can also use interactive dialogs instead of or in combination with command-line arguments by giving either the `--dialogs` or `--interactive` argument:
 
 ```
 ./salomon.sh --dialogs
