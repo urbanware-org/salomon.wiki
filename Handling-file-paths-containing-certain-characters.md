@@ -2,10 +2,9 @@
 
 **Table of contents**
 *   [General information](#general-information)
-*   Escaping characters
-    * [Whitespaces](#escaping-whitespaces)
-    * [Quotation marks](#escaping-quotation-marks)
-    * [Backslashes](#escaping-backslashes)
+*   [Escaping whitespaces](#escaping-whitespaces)
+*   [Escaping quotation marks](#escaping-quotation-marks)
+*   [Escaping backslashes](#escaping-backslashes)
 
 ----
 
