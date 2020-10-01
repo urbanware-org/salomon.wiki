@@ -14,7 +14,9 @@ However, if you give further arguments like this
 
 those values will be automatically applied to the dialogs. For example, the dialog window asking for the input file will already contain `/var/log/foobar.log`, which can still be changed.
 
-The dialogs inside the text-based user interface can be displayed using the tools `dialog` and `whiptail`. By default, *Salomon* automatically detects which of both is installed and uses the the corresponding one. If both are installed, `dialog` is being preferred. However, you can explicitly set the one you want to use inside `salomon.cfg`. For example, if you want to only use `whiptail`, edit the file and set the value of the option `dialog_program` from `auto` to `whiptail`:
+The dialogs inside the text-based user interface can be displayed using the tools `dialog` and `whiptail`. By default, *Salomon* automatically detects which of both is installed and uses the the corresponding one. If both are installed, `dialog` is being preferred.
+
+However, you can explicitly set the one you want to use inside `salomon.cfg`. For example, if you want to only use `whiptail`, edit the file and set the value of the option `dialog_program` from `auto` to `whiptail`:
 
 ```ini
 dialog_program=whiptail
