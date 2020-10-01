@@ -14,15 +14,13 @@ However, if you give further arguments like this
 
 those values will be automatically applied to the dialogs. For example, the dialog window asking for the input file will already contain `/var/log/foobar.log`, which can still be changed.
 
-The dialogs inside the text-based user interface can be displayed using the tools `dialog` and `whiptail`. By default, *Salomon* automatically detects which of both is installed and uses the the corresponding one. If both are installed, `dialog` is being preferred. However, you can explicitly set the one you want to use inside the `salomon.cfg` file.
-
-Furthermore, you can set which dialogs should be shown when using interactive mode. For example, if you want to disable the welcome dialog, edit `salomon.cfg` and change the value of the option
+The dialogs inside the text-based user interface can be displayed using the tools `dialog` and `whiptail`. By default, *Salomon* automatically detects which of both is installed and uses the the corresponding one. If both are installed, `dialog` is being preferred. However, you can explicitly set the one you want to use inside `salomon.cfg`. For example, if you want to only use `whiptail`, edit the file and set the value of the option `dialog_program` from `auto` to `whiptail`:
 
 ```ini
-dialog_show_welcome=1
+dialog_program=whiptail
 ```
 
-to the following:
+Furthermore, you can set which dialogs should be shown when using interactive mode. For example, if you want to disable the welcome dialog, edit `salomon.cfg` and change the value of the option `dialog_show_welcome` from `1` to `0`:
 
 ```ini
 dialog_show_welcome=0
