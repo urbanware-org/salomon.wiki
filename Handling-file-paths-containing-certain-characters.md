@@ -23,20 +23,13 @@ Below you can find a few examples of escaped characters.
 
 ### Whitespaces
 
-**Single space**
+| Type                            | File path                                | Escaped                                      |
+| :------------------------------ | :--------------------------------------- | :------------------------------------------- |
+| Single space                    | `/home/johndoe/server mails.log`         | `/home/johndoe/server\ mails.log`            |
+| Multiple spaces                 | `/home/johndoe/server user logins.log`   | `/home/johndoe/server\ user\ logins.log`     |
+| Multiple spaces (consecutively) | `/home/johndoe/server   user logins.log` | `/home/johndoe/server\ \ \ user\ logins.log` |
 
-*   File path:  `/home/johndoe/server mails.log`
-*   Escaped:    `/home/johndoe/server\ mails.log`
 
-**Multiple spaces**
-
-*   File path:  `/home/johndoe/server user logins.log`
-*   Escaped:    `/home/johndoe/server\ user\ logins.log`
-
-**Multiple spaces (consecutively)**
-
-*   File path:  `/home/johndoe/server   user logins.log`
-*   Escaped:    `/home/johndoe/server\ \ \ user\ logins.log`
 
 ### Quotation marks
 
