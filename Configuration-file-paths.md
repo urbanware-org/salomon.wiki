@@ -1,7 +1,5 @@
 # Configuration file paths
 
-----
-
 You do not have to give the full path to the config files for *Salomon* if these are located in the corresponding sub-directories.
 
 So, in case you only give the file name (instead of the path) for the color or filter config like this
