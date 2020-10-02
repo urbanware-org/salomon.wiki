@@ -16,11 +16,9 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 ## Documentation and usage information
 
-### Components
-
 Detailed information about the usage of the components can be found below.
 
-#### Main component `salomon.sh`
+### Main component `salomon.sh`
 
 > The documentation below about the main component is incomplete, yet.<br>You may take a look at `usage_salomon.txt` inside the `docs` sub-directory instead.
 
@@ -30,18 +28,14 @@ Detailed information about the usage of the components can be found below.
 *   [Handling file paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/Handling-file-paths-containing-certain-characters)
 *   Using [interactive dialogs](https://github.com/urbanware-org/salomon/wiki/Interactive-dialogs)
 
-#### Additional components
+### Additional components
 
 *   [Installation script](Installation-script) `install.sh`
 *   [Compatibility script](Compatibility-script) `compat.sh`
 
-#### Documentation files
+### Documentation files
 
 In the `docs` sub-directory of the project, there are plain text files also containing a detailed documentation for each component with further information and usage examples.
-
-### Color configuration files
-
-
 
 [Top](#)
 
