@@ -8,7 +8,7 @@
 
 ## General information
 
-The given highlighting terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple terms (consecutive) per rule are supported, see example 6 below for details.
+The given highlighting terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per rule are supported, see example 6 below for details.
 
 You can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based interface (`tty`) you can only use the 16 pre-defined colors.
 
