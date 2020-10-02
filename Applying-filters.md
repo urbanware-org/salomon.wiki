@@ -13,25 +13,25 @@ You can filter the output to e.g. only return lines that contain certain terms. 
 For example, to only return lines that contain the term `error` you can use the filter argument as follows:
 
 ```
-./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/colors.cfg -f error
+./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/foo_colors.cfg -f error
 ```
 
 Als already mentioned, the pattern also allows spaces, but when using spaces the criteria must be enclosed either with single (`'`) or double (`"`) quotes, for example:
 
 ```
-./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/colors.cfg -f "error while"
+./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/foo_colors.cfg -f "error while"
 ```
 
 This will return lines that contain the term `error while`, but no lines which contain only one of those words. In case this does not work properly, you may try escaping the space (or all of them if there are multiple) using a backslash (`\`) like this:
 
 ```
-./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/colors.cfg -f "error\ while"
+./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/foo_colors.cfg -f "error\ while"
 ```
 
 Furthermore, the pattern allows multiple terms. These must be separated with semicolons and also be enclosed either with single (`'`)or double (`"`) quotes, for example:
 
 ```
-./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/colors.cfg -f "error;warning;success"
+./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/foo_colors.cfg -f "error;warning;success"
 ```
 
 This will return lines that contain at least one of those terms.
@@ -39,7 +39,7 @@ This will return lines that contain at least one of those terms.
 A combination of spaces and multiple terms inside the pattern also is supported:
 
 ```
-./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/colors.cfg -f "error while;warning;success"
+./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/foo_colors.cfg -f "error while;warning;success"
 ```
 
 [Top](#)
@@ -53,7 +53,7 @@ Inside the `filters` sub-directory there is a sample filter config file named `s
 For example, to use the file '/var/log/filter.cfg' as filter pattern execute the script as follows:
 
 ```
-./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/colors.cfg -f /home/johndoe/filter.cfg
+./salomon.sh -a monitor -i /var/log/foobar.log -c /home/johndoe/foo_colors.cfg -f /home/johndoe/filter.cfg
 ```
 
 Please notice that in case the file does not exist, the script will interpret the given path as a pattern instead of a file path.
