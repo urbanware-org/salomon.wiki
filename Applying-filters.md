@@ -44,7 +44,7 @@ A combination of spaces and multiple terms inside the pattern also is supported:
 
 [Top](#)
 
-## Filter config file
+## Filter config files
 
 Even though, the help output of the script returns that the filter argument expects a pattern, it is also possible to give a config file containing the pattern.
 
