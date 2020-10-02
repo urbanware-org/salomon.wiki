@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Color config files](#color-config-files)
-*   [Highlighting](#highlighting)
+*   [Highlighting methods](#highlighting-methods)
     * [Filter terms](#filter-terms)
     * [Whole lines](#whole-lines)
 
@@ -18,7 +18,7 @@ Details about color configuration files can also be found [here](https://github.
 
 [Top](#)
 
-## Highlighting
+## Highlighting methods
 
 ### Filter terms
 
