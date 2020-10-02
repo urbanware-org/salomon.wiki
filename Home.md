@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Quick start](#quick-start)
-*   [Documentation and usage information](#documentation-and-usage-information)
+*   [Documentation and usage](#documentation-and-usage)
 *   [Palette for 256 colors](#palette-for-256-colors)
 *   [Useless facts](#useless-facts)
 
@@ -14,7 +14,7 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 [Top](#)
 
-## Documentation and usage information
+## Documentation and usage
 
 Detailed information about the usage of the components can be found below.
 
@@ -24,7 +24,7 @@ Detailed information about the usage of the components can be found below.
 
 *   Managing [color configuration files](Color-configuration-files)
 *   [Colorizing and highlighting certain lines](https://github.com/urbanware-org/salomon/wiki/Colorizing-and-highlighting-certain-lines)
-*   [Processing input files](https://github.com/urbanware-org/salomon/wiki/Processing-input-files) (analyze and monitor files)
+*   [Processing input files](https://github.com/urbanware-org/salomon/wiki/Processing-input-files) (monitoring and analyzing)
 *   [Handling file paths containing certain characters](https://github.com/urbanware-org/salomon/wiki/Handling-file-paths-containing-certain-characters)
 *   Using [interactive dialogs](https://github.com/urbanware-org/salomon/wiki/Interactive-dialogs)
 
