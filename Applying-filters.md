@@ -1,11 +1,8 @@
 # Applying filters
 
 **Table of contents**
-*   [Relevant keystrokes](#relevant-keystrokes)
-*   [Monitoring files](#monitoring-files)
-*   [Analyzing files](#analyzing-files)
-*   [Multiple input files](#multiple-input-files)
-*   [Merging multiple input files](#merging-multiple-input-files)
+*   [Filter patterns](#filter-patterns)
+*   [Filter config files](#filter-config-files)
 
 ----
 
