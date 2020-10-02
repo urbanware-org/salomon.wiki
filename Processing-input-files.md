@@ -50,7 +50,9 @@ Alternatively, you can also give the `--analyze` command-line argument instead o
 
 ## Multiple input files
 
-You can also provide multiple (two or more) input files at once. When analyzing files, they will be processed one by another.
+You can also provide multiple (two or more) input files at once.
+
+When monitoring multiple files a separator will be displayed that shows to which file a new line was last added and when analyzing they will simply be processed one by another.
 
 For example, to monitor the files `/var/log/foo.log` and `/var/log/bar.log` using the file `foo_colors.cfg` to colorize certain lines:
 
@@ -58,15 +60,15 @@ For example, to monitor the files `/var/log/foo.log` and `/var/log/bar.log` usin
 ./salomon.sh -a monitor -i /var/log/foo.log -i /var/log/bar.log -c foo_colors.cfg
 ```
 
-Notice that the argument `-i` is required for each file given.
+Notice that the argument `-i` is required for each input file given.
 
 [Top](#)
 
 ## Merging multiple input files
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/merge.png" alt="Merge sign" height="86" width="86px" align="right"/>When analyzing multiple input files, they are processed one after another by default.
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/merge.png" alt="Merge sign" height="86" width="86px" align="right"/>This feature is primarily intended for the analyzing multiple files.
 
-However, in some cases it is useful to be able to merge several log files of the same type (e.g. mail logs) into one, especially when working with timestamps.
+Usually the files are processed one after another by default. However, in some cases it is useful to be able to merge several log files of the same type (e.g. mail logs) into one, especially when working with timestamps.
 
 This can simply be done using the `--merge` argument. For example:
 
@@ -74,6 +76,6 @@ This can simply be done using the `--merge` argument. For example:
 ./salomon.sh -a monitor -i /var/log/maillog_1.log -i /var/log/maillog_2.log -i /var/log/maillog_3.log -c foo_colors.cfg --merge
 ```
 
-When using `--merge` with monitoring mode, it simply hides the file separators inside the output.
+When using `--merge` with monitoring mode, it simply removes the file separators from the output.
 
 [Top](#)
