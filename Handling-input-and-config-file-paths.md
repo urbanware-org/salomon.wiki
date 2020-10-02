@@ -1,4 +1,4 @@
-# Color configuration files
+# Handling input and config file paths
 
 **Table of contents**
 *   [Input files](#input-files)
