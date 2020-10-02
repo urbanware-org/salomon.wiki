@@ -22,6 +22,8 @@ Detailed information about the usage of the components can be found below.
 
 > The documentation below about the main component is incomplete, yet.<br>You may take a look at `usage_salomon.txt` inside the `docs` sub-directory instead.
 
+**Fundamental**
+
 *   Managing [color configuration files](Color-configuration-files)
 *   [Colorizing and highlighting certain lines](https://github.com/urbanware-org/salomon/wiki/Colorizing-and-highlighting-certain-lines)
 *   [Processing input files](https://github.com/urbanware-org/salomon/wiki/Processing-input-files) (monitoring and analyzing)
