@@ -2,7 +2,7 @@ Wiki
 
 * [Home](Home)
 
-Installation
+**Installation**
 
 * [Compatibility script](Compatibility-script)
 * [Installation script](Installation-script) (optional)
