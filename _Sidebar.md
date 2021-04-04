@@ -1,7 +1,8 @@
 Wiki
 
-* [Home](home)
+* [Home](Home)
 
 Installation
 
-* [Installation script](installation-script)
+* [Compatibility script](Compatibility-script)
+* [Installation script](Installation-script)
