@@ -16,7 +16,7 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 ## Documentation and usage
 
-You can find fundamental usage information inside this wiki (see sidebar).
+You can find fundamental usage information inside this wiki. See the sidebar for the corresponding page.
 
 In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
 
