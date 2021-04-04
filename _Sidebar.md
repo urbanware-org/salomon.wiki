@@ -22,6 +22,6 @@
 * [Colorizing and highlighting certain lines](Colorizing-and-highlighting-certain-lines)
 * [Handling file paths containing certain characters](Handling-file-paths-containing-certain-characters)
 
-Development
+**Development**
 
 * [Debugging and testing](Debugging-and-testing)
