@@ -2,7 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_dialog_inputfile.png" alt="Salomon interactive dialog" align="right"/>You can also use interactive dialogs instead of or in combination with command-line arguments.
 
-Simply execute the script with the `--dialogs` or `--interactive` argument:
+:information_source: In case an error occurs when running the script, you may run the [compatibility script](https://github.com/urbanware-org/salomon/wiki/Compatibility-script) for details.
+
+Simply execute the script with the `--dialogs` or `--interactive` argument.
 
 ```
 ./salomon.sh --dialogs
