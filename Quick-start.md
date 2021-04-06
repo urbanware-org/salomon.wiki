@@ -1,8 +1,8 @@
 # Quick start guide
 
-This is a short and simple usage example for getting started with *Salomon*.
+:information_source: In case an error occurs when running the script, you may run the [compatibility script](https://github.com/urbanware-org/salomon/wiki/Compatibility-script) for details.
 
-In case an error occurs when running the script, you may run the [compatibility script](https://github.com/urbanware-org/salomon/wiki/Compatibility-script) for details.
+This is a short and simple usage example for getting started with *Salomon*.
 
 ## Starting situation
 
