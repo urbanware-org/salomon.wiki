@@ -2,6 +2,11 @@
 
 * [Home](Home)
 
+**Quick start**
+
+* [Quick start guide](Quick-start)
+* [Interactive dialogs](Interactive-dialogs)
+
 **Installation**
 
 * [Compatibility script](Compatibility-script)
@@ -10,11 +15,6 @@
 **Configuration**
 
 * [Color configuration files](Color-configuration-files)
-
-**Quick start**
-
-* [Quick start guide](Quick-start)
-* [Interactive dialogs](Interactive-dialogs)
 
 **Usage**
 
