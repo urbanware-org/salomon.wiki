@@ -2,6 +2,8 @@
 
 This is a short and simple usage example for getting started with *Salomon*.
 
+In case an error occurs when running the script, you may run the [compatibility script](https://github.com/urbanware-org/salomon/wiki/Compatibility-script) for details.
+
 ## Starting situation
 
 Inside the `samples` sub-directory you can find the file `foobar.log` containing these lines
