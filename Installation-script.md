@@ -30,7 +30,7 @@ In order to verify the integrity of the archive you have downloaded, you will ne
 
 For example, if you want to verify the file `salomon-release-1.18.3.tar.gz`, download the checksum file `salomon-release-1.18.3.tar.gz.sha256` directly from the assets of the [official release](https://github.com/urbanware-org/salomon/releases/tag/1.18.3).
 
-Copy the checksum file into the same directory from the archive and execute the following shell command:
+Then, copy the checksum file into the same directory from the archive and execute the following shell command:
 
 ```perl
 sha256sum -c salomon-release-1.18.3.tar.gz.sha256
