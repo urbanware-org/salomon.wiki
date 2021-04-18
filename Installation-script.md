@@ -20,7 +20,7 @@ Details can be found inside the `usage_install.txt` file in the `docs` sub-direc
 
 ## Verify archive integrity
 
-Before installing *Salomon*, [verifying the archive integrity](Verifying-archive-integrity) is recommended.
+Before installing *Salomon*, it is recommended to [verify the archive integrity](Verifying-archive-integrity).
 
 [Top](#)
 
