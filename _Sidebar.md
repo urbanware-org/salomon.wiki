@@ -9,9 +9,9 @@
 
 **Installation**
 
+* [Verifying archive integrity](Verifying-archive-integrity) (recommended)
 * [Compatibility script](Compatibility-script)
 * [Installation script](Installation-script) (optional)
-* [Verifying archive integrity](Verifying-archive-integrity) (recommended)
 
 **Configuration**
 
