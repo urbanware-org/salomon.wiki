@@ -40,9 +40,9 @@ Further information can be found on the [color configuration files](Color-config
 *   The original notation of the project name was *SaLoMon*.
 *   The first version uploaded on *GitHub* was *Salomon* 1.6.2 built on April 30<sup>th</sup>, 2015.
 
-### *Pylomon* project
+### *Pylomon* project <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="Pylomon logo" height="192px" width="192px" align="right"/>
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="Pylomon logo" height="192px" width="192px" align="right"/>When I started developing *Salomon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
+When I started developing *Salomon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
 
 During this realization I thought about rewriting the project with *Python* named *Pylomon* (***Py****thon-based* ***lo****g* *file* ***mon****itor*) in order to use less code and make it more readable.
 
