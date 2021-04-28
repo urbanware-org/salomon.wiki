@@ -42,7 +42,7 @@ Further information can be found on the [color configuration files](Color-config
 
 ### *Pylomon* project
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="Pylomon logo" height="186px" width="186px" align="left"/>When I started developing *Salomon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/pylomon.png" alt="Pylomon logo" height="186px" width="186px" align="right"/>When I started developing *Salomon*, it used to be a small and simple log monitoring tool. Gradually, features have been added and so the complexity of the code arose.
 
 During this realization I thought about rewriting the project with *Python* named *Pylomon* (***Py****thon-based* ***lo****g* *file* ***mon****itor*) in order to use less code and make it more readable.
 
