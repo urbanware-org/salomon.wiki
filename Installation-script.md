@@ -28,7 +28,27 @@ Before installing *Salomon*, it is recommended to [verify the archive integrity]
 
 The project will be installed to `/opt/salomon` and a symbolic link to its main script will be created in `/usr/local/bin` by default. If that directory is not part of the path related environment variable, the symbolic link will be created inside `/usr/bin` instead.
 
-Now, to install, type one of the following commands, depending on the way you prefer.
+### Download and install
+
+You can download and install latest version using the following commands. 
+
+First, set a variable that contains the version number. For example, to download version **1.19.0** use the following command (without any spaces).
+
+```bash
+version="1.19.0"
+```
+
+Then, execute the following commands. Due to the fact, that **superuser privileges** are required for the installation process, `sudo` is used for this step.
+
+```bash
+wget --content-disposition https://github.com/urbanware-org/salomon/releases/download/${version}/salomon-release-${version}.tar.gz
+tar xfv salomon-release-${version}.tar.gz
+sudo salomon-${version}/install.sh -i
+```
+
+### Install already downloaded version
+
+In order to install *Salomon* in case you have already downloaded and extracted its archive, type one of the following commands, depending on the way you prefer.
 
 Either as normal user via `sudo` 
 ```
