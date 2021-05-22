@@ -38,7 +38,7 @@ First, set a variable that contains the version number. For example, to download
 version="1.19.0"
 ```
 
-Then, execute the following commands. Due to the fact, that **superuser privileges** are required for the installation process, `sudo` is used for this step.
+Then, execute the following commands. The download should be done as normal user, but **superuser privileges** are required for the installation process, so `sudo` is used for this step.
 
 ```bash
 wget --content-disposition https://github.com/urbanware-org/salomon/releases/download/${version}/salomon-release-${version}.tar.gz
