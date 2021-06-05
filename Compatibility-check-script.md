@@ -1,4 +1,4 @@
-# Compatibility script
+# Compatibility check script
 
 **Table of contents**
 *   [Perform check](#perform-check)
