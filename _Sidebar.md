@@ -9,9 +9,14 @@
 
 **Installation** (optional)
 
-* [Verifying archive integrity](Verifying-archive-integrity) (recommended)
-* [Compatibility script](Compatibility-script)
-* [Installation script](Installation-script) (optional)
+
+
+* [Verifying archive integrity](Verifying-archive-integrity)
+* [Installation script](Installation-script)
+
+**Compatibility**
+
+* [Compatibility check script](Compatibility-script)
 
 **Configuration**
 
