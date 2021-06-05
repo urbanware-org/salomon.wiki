@@ -9,10 +9,10 @@
 
 **Installation** (optional)
 
-
-
-* [Verifying archive integrity](Verifying-archive-integrity)
-* [Installation script](Installation-script)
+* [Quick installation guide](Quick-installation-guide)
+* Manually downloaded archive
+    * [Verifying archive integrity](Verifying-archive-integrity)
+    * [Installation script](Installation-script)
 
 **Compatibility**
 
