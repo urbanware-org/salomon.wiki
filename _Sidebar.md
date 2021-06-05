@@ -16,7 +16,7 @@
 
 **Compatibility**
 
-* [Compatibility check script](Compatibility-script)
+* [Compatibility check script](Compatibility-check-script)
 
 **Configuration**
 
