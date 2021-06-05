@@ -7,7 +7,7 @@
 * [Quick start guide](Quick-start)
 * [Interactive dialogs](Interactive-dialogs)
 
-**Installation**
+**Installation** (optional)
 
 * [Verifying archive integrity](Verifying-archive-integrity) (recommended)
 * [Compatibility script](Compatibility-script)
