@@ -22,7 +22,7 @@ sudo salomon-${version}/install.sh -i
 
 ## Without `sudo`
 
-Another way is to use `su` in case `sudo` is not configured or you do not want to use `sudo`.
+Another way is to use `su` in case `sudo` is not configured or you do not want to use it.
 
 ```bash
 version="1.19.0"
