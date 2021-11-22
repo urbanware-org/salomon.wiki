@@ -32,7 +32,7 @@ The project has been tested on the following distributions, yet.
 | *OpenBSD*    |     6.6 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
 | *OpenBSD*    |     6.7 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
 
-[Top](#running-salomon-on-bsd-)
+[Top](#running-salomon-on-bsd)
 
 ## Limitations 
 
@@ -48,4 +48,4 @@ Furthermore, `-hm` (or `--highlight-matches`) is identical with `-hu` (or `--hig
 
 The remove pattern from `-r` (or `--remove`) is always case-sensitive unless one of those highlighting arguments is also given. If so, the remove pattern is automatically applied in upper case for those lines. So, in that constellation the pattern is case-insensitive.
 
-[Top](#running-salomon-on-bsd-)
+[Top](#running-salomon-on-bsd)
