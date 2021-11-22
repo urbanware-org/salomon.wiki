@@ -17,6 +17,7 @@
 **Compatibility**
 
 * [Compatibility check script](Compatibility-check-script)
+* [Running *Salomon* on *BSD*](Running-salomon-on-bsd)
 
 **Configuration**
 
