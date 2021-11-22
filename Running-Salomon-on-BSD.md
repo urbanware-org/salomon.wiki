@@ -13,7 +13,7 @@ Once created from a fork of the original project, *Salomon-BSD* was merged with 
 
 Thus, there is a single program for both platforms, *Linux* and *BSD*.
 
-[Top](#running-salomon-on-bsd-)
+[Top](#running-salomon-on-bsd)
 
 ## Distributions
 
