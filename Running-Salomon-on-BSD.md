@@ -1,7 +1,7 @@
 # Running *Salomon* on *BSD*
 
 **Table of contents**
-*   [Quick start](#quick-start)
+*   [Details](#details)
 *   [Distributions](#distributions)
 *   [Limitations](#limitations)
 
