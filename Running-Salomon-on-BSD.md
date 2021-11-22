@@ -9,7 +9,7 @@
 
 ## Details
 
-Once created from a fork of the original project, *Salomon-BSD* was merged with the *Salomon* project again after modifying and unifying the platform dependent code. So, there is a single program for both platforms, *Linux* and *BSD*.
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/merge_bsd.png" alt="Merge" height="128px" width="128px" align="right"/> Once created from a fork of the original project, *Salomon-BSD* was merged with the *Salomon* project again after modifying and unifying the platform dependent code. So, there is a single program for both platforms, *Linux* and *BSD*.
 
 The command-line arguments and the configuration files as well as the functionality of the project is completely identical on both platforms. However, there is the well-known [limitation](#limitations) on *OpenBSD* when using certain command-line arguments.
 
