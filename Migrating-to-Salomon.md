@@ -20,11 +20,8 @@ Perform the following steps to migrate:
 
 1.  Download the latest *Salomon* release and extract it.
 1.  Backup your `/opt/salomon-bsd` directory.
-1.  Navigate to `/opt`, run the installation script :<br><br>
-    ```
-    /opt/salomon-bsd/install.sh -u
-    ```
-    and select the option to completely remove *Salomon-BSD*.
+1.  Navigate to `/opt`, run the installation script via `/opt/salomon-bsd/install.sh -u`.
+1.  Select the option to completely remove *Salomon-BSD*.
 1.  Run the installation script from the extracted directors via `install.sh -i` and select your desired options.
 1.  Copy your backed up `salomon.cfg` into `/opt/salomon`.
 1.  Copy the contents of the backed up `colors` directory to `/opt/salomon/colors`.
