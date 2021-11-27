@@ -22,7 +22,7 @@
 
 * [Color configuration files](Color-configuration-files)
 
-**Salomon-BSD**
+***Salomon-BSD***
 
 * [Running *Salomon* on *BSD*](Running-salomon-on-bsd)
 * [Migrating to *Salomon*](Migrating-to-salomon)
