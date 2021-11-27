@@ -25,7 +25,7 @@
 **Salomon-BSD**
 
 * [Running *Salomon* on *BSD*](Running-salomon-on-bsd)
-* [Migrating to **Salomon**](Migrating-to-salomon-bsd)
+* [Migrating to *Salomon*](Migrating-to-salomon)
 
 **Usage**
 
