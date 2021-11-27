@@ -17,11 +17,15 @@
 **Compatibility**
 
 * [Compatibility check script](Compatibility-check-script)
-* [Running *Salomon* on *BSD*](Running-salomon-on-bsd)
 
 **Configuration**
 
 * [Color configuration files](Color-configuration-files)
+
+**Salomon-BSD**
+
+* [Running *Salomon* on *BSD*](Running-salomon-on-bsd)
+* [Migrating to **Salomon**](Migrating-to-salomon-bsd)
 
 **Usage**
 
