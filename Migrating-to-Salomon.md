@@ -2,44 +2,57 @@
 
 **Table of contents**
 *   [Notice](#notice)
-*   [Instructions](#instructions)
-
-----
+*   [Migration with a new Salomon installation](#migration-with-a-new-salomon-installation)
+*   [Migration with Salomon already installed](#migration-with-salomon-already-installed)
 
 ## Notice
 
-These migration instructions are only relevant if you have installed *Salomon* via its `install.sh` script.
+If the *Salomon-BSD* installation directory (`/opt/salomon-bsd`) exists on your system, you can migrate the config files from *Salomon-BSD* to *Salomon*.
 
-Below you can find the installation script steps.
+Before migrating the config files it is recommended to create a backup first.
+
+The steps below require superuser privileges. In case you are logged in as **root**, `sudo` can be omitted.
+
+## Migration with a new Salomon installation
+
+When installing *Salomon*, you will be prompted whether you want to migrate the config files or not.
+
+After confirming the migration the installation process will copy the config files as follows:
+
+| Source files                 | Destination directory  |
+| ---------------------------- | ---------------------- |
+| `/opt/salomon-bsd/*.cfg`     | `/opt/salomon`         |
+| `/opt/salomon-bsd/colors/*`  | `/opt/salomon/colors`  |
+| `/opt/salomon-bsd/filters/*` | `/opt/salomon/filters` |
+
+The *Salomon-BSD* installation directory (including all files) will remain untainted.
+
+After the installation is completed you can uninstall *Salomon-BSD* by simply removing its installation directory:
+
+```bash
+sudo rm -fR /opt/salomon-bsd
+```
+
+Do **not** use the `/opt/salomon-bsd/install.sh` script to uninstall *Salomon-BSD* it as this would cause problems with the current *Salomon* installation.
 
 [Top](#)
 
-## Instructions
+## Migration with Salomon already installed
 
-### Using the installation script
+The easiest and recommended way is to manually copy them as follows:
 
-The migration can be done using the `install.sh` script. See the documentation file `usage_install.txt` for details.
+```bash
+sudo cp /opt/salomon-bsd/salomon.cfg  /opt/salomon
+sudo cp /opt/salomon-bsd/colors/*     /opt/salomon/colors
+sudo cp /opt/salomon-bsd/filters/*    /opt/salomon/filters
+```
 
-### Manual steps
+When done, you can uninstall *Salomon-BSD* by simply removing its installation directory:
 
-Perform the following steps to migrate:
+```bash
+sudo rm -fR /opt/salomon-bsd
+```
 
-1.  Download the latest *Salomon* release and extract it.
-1.  Backup your `/opt/salomon-bsd` directory.
-1.  Navigate to `/opt`, run the installation script as follows:
-    ```
-    /opt/salomon-bsd/install.sh -u
-    ```
-1.  Select the option to completely remove *Salomon-BSD*.
-1.  Run the installation script from the extracted directors via 
-    ```
-    /opt/salomon/install.sh -i
-    ```
-    and select your desired options.
-1.  Copy your backed up `salomon.cfg` into `/opt/salomon`.
-1.  Copy the contents of the backed up `colors` directory to `/opt/salomon/colors`.
-1.  Copy the contents of the backed up `filters` directory to `/opt/salomon/filters`.
-
-The migration should be completed now.
+Do **not** use the `/opt/salomon-bsd/install.sh` script to uninstall *Salomon-BSD* it as this would cause problems with the current *Salomon* installation.
 
 [Top](#)
