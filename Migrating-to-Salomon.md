@@ -2,8 +2,8 @@
 
 **Table of contents**
 *   [Notice](#notice)
-*   [Migration with a new Salomon installation](#migration-with-a-new-salomon-installation)
-*   [Migration with Salomon already installed](#migration-with-salomon-already-installed)
+*   [Migration with a new *Salomon* installation](#migration-with-a-new-salomon-installation)
+*   [Migration with *Salomon* already installed](#migration-with-salomon-already-installed)
 
 ## Notice
 
@@ -13,7 +13,7 @@ Before migrating the config files it is recommended to create a backup first.
 
 The steps below require superuser privileges. In case you are logged in as **root**, `sudo` can be omitted.
 
-## Migration with a new Salomon installation
+## Migration with a new *Salomon* installation
 
 When installing *Salomon*, you will be prompted whether you want to migrate the config files or not.
 
@@ -37,7 +37,7 @@ Do **not** use the `/opt/salomon-bsd/install.sh` script to uninstall *Salomon-BS
 
 [Top](#)
 
-## Migration with Salomon already installed
+## Migration with *Salomon* already installed
 
 The easiest and recommended way is to manually copy them as follows:
 
