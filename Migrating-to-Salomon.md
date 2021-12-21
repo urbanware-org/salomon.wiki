@@ -15,6 +15,8 @@ The steps below require superuser privileges. In case you are logged in as **roo
 
 ## Migration with a new *Salomon* installation
 
+This applies to the case when *Salomon-BSD* is already installed on the system and you are installing *Salomon* via its installation script.
+
 When installing *Salomon*, you will be prompted whether you want to migrate the config files or not.
 
 After confirming the migration the installation process will copy the config files as follows:
@@ -38,6 +40,8 @@ Do **not** use the `/opt/salomon-bsd/install.sh` script to uninstall *Salomon-BS
 [Top](#)
 
 ## Migration with *Salomon* already installed
+
+This applies to the case when *Salomon* was already installed in parallel with *Salomon-BSD* installed before.
 
 The easiest and recommended way is to manually copy them as follows:
 
