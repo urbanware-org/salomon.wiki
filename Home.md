@@ -20,6 +20,8 @@ You can find fundamental usage information inside this wiki. See the sidebar for
 
 In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
 
+There also is the a dialog-based help script (`help.sh`) which simply displays those files using a shell dialog tool.
+
 [Top](#)
 
 ## Palette for 256 colors
