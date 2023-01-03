@@ -4,6 +4,7 @@
 *   [General information](#general-information)
 *   [Verify archive integrity](#verify-archive-integrity)
 *   [Install *Salomon*](#install-salomon)
+*   [Update *Salomon*](#update-salomon)
 *   [Uninstall *Salomon*](#uninstall-salomon)
 
 ----
@@ -48,7 +49,7 @@ sudo salomon-${version}/install.sh -i
 
 ### Install already downloaded version
 
-In order to install *Salomon* in case you have already downloaded and extracted its archive, type one of the following commands, depending on the way you prefer.
+In order to install *Salomon* in case you have already downloaded and extracted its archive and run one of the following commands (inside the extracted directory), depending on the way you prefer.
 
 Either as normal user via `sudo` 
 ```
@@ -68,14 +69,34 @@ salomon --help
 
 [Top](#)
 
+## Update *Salomon*
+
+You can also update *Salomon* using the installation script in case it is installed already.
+
+Simply download a newer version, extract its archive and run the installation script from there as described above.
+
+When it shows the message that the target directory already exists and you can either only install the program relevant files and keep all config files and settings or perform a clean installation which will delete the directory and reinstall the original files, select **No**.
+
+Nevertheless, it is recommended to backup the user-defined configs and settings first.
+
+[Top](#)
+
 ## Uninstall *Salomon*
 
-To uninstall, type one of the following commands, depending on the way you prefer.
+To uninstall, go to the installation directory
+
+```
+cd /opt/salomon
+```
+
+and run one of the following commands, depending on the way you prefer.
 
 Either as normal user via `sudo` 
+
 ```
 sudo ./install.sh -u
 ```
+
 or directly when logged in as **root**:
 
 ```
