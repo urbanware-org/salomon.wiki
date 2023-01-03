@@ -20,7 +20,7 @@ You can find fundamental usage information inside this wiki. See the sidebar for
 
 In the `docs` sub-directory of the project, there are plain text files containing a detailed documentation for each component with further information and usage examples.
 
-There also is the a dialog-based help script (`help.sh`) which simply displays those files using a shell dialog tool.
+There also is the a dialog-based help script (`help.sh`) which simply displays those files using a shell dialog tool. In order to display the documentation files with dialogs, either `dialog` or the `whiptail` tool must be installed.
 
 [Top](#)
 
