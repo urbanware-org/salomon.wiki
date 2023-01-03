@@ -1,7 +1,7 @@
 # Color configuration files
 
 **Table of contents**
-*   [General information](#general-information)
+*   [Configuration file structure](#configuration-file-structure)
 *   [Usage examples](#usage-examples)
 
 ----
@@ -76,9 +76,12 @@ lightblue   info
 
 Requested result:
 
- * Lines containing the term `important` shall be highlighted **orange**.
+ * Lines containing the term `important` shall be highlighted in **orange**.
 
-There is no color name for orange, so it must be given via color code.
+There is no color name for orange, so it must be given via color code from the [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png). As already mentioned [above](#configuration-file-structure), there may be some restrictions, depending on the terminal emulator.
+
+Inside the palette there are various shades of orange, color **214** amongst them. So, instead of a color name, the corresponding number must be given.
+
 ```
 214         important
 ```
