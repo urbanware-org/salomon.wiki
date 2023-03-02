@@ -12,7 +12,7 @@
 * [Quick installation guide](Quick-installation-guide)
 * Manually downloaded archive
     * [Verifying archive integrity](Verifying-archive-integrity)
-    * [Installation script](Installation-script)
+    * [Installation script](Installation-script) (install, update and uninstall)
 
 **Compatibility**
 
