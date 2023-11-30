@@ -120,25 +120,32 @@ lightred    has\ failed
 
 ### Example 6
 
-Another additional way of highlighting lines are the additional formatting options for bold and underlined text.
+Another additional way of highlighting lines are the additional formatting options like bold and underlined text.
 
-Notice that terminal emulators must support these options. Among them, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
+Notice that terminal emulators must support these options in order to use them. Among those, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
 
-However, these formatting options do not have any effect on a pure text-based interface (`tty`).
+However, these formatting options do not have any effect on a pure text-based interface (tty).
 
-```
+Available options (self-explaining), which can also be combined:
+
+| Option                             | Effect          |
+| ---------------------------------- | --------------- |
+| `-b`, `-bold`                      | Bold            |
+| `-bl`, `-blink`                    | Blinking        |
+| `-d`, `-dim`                       | Dimmed          |
+| `-i`, `-italic`                    | Italic          |
+| `-s`, `-strikethrough`             | Striked through |
+| `-u`, `-underline` , `-underlined` | Underlined      | 
+
 lightred-bold               failed
-yellow-underlined           yellow
+yellow-underlined           warning
 lightgreen-bold-underlined  success
-```
 
-There are also short variants of the formatting options:
+Same with short variants of the formatting options:
 
-```
 lightred-b      failed
-yellow-u        yellow
+yellow-u        warning
 lightgreen-b-u  success
-```
 
 ### Example 7
 
