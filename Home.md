@@ -4,6 +4,7 @@
 *   [Quick start](#quick-start)
 *   [Documentation and usage](#documentation-and-usage)
 *   [Palette for 256 colors](#palette-for-256-colors)
+*   [Formatting options](#formatting-options)
 *   [Useless facts](#useless-facts)
 
 ----
@@ -31,6 +32,16 @@ Since *Salomon* version 1.8.0, you can choose from a 256-color palette instead o
 Further information can be found on the [color configuration files](Color-configuration-files) page as well as inside the file `sample_colors.cfg` located in the `colors` sub-directory.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png" alt="256-color palette"/>
+
+[Top](#)
+
+## Formatting options
+
+Since *Salomon* version 1.23.0, you can also highlight lines with the additional formatting options like bold and underlined text.
+
+Further information can be found on the [color configuration files](Color-configuration-files) page as well as inside the file `sample_colors.cfg` located in the `colors` sub-directory.
+
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/format_list.gif" alt="Format list"/>
 
 [Top](#)
 
