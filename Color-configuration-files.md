@@ -65,7 +65,7 @@ Notice that terminal emulators must support these options. Among them, the under
 
 However, these formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`).
 
-Before using them (no matter in which environment or terminal emulator), run *Salomon* with the command-line argument
+Before using them (no matter in which environment or terminal emulator), run *Salomon* as follows
 
 ```
 ./salomon.sh --format-list
