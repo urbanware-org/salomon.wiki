@@ -18,17 +18,19 @@ yellow      warn
 lightgreen  success
 ```
 
-The given terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per rule are supported, see example 6 below for details.
+The given terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per rule are supported, see example 5 below for details.
 
 ### Highlight using colors
 
 For highlighting you can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based user interface (`tty`) you can only use the 16 pre-defined colors.
 
-Details about the numbers and the corresponding colors can be printed on the shell by running *Salomon* with the `--color-table` command-line argument.
+You may run Salomon with the command-line argument to view the color table
 
 ```
 ./salomon.sh --color-table
 ```
+
+to see which colors are supported by the terminal emulator and to get the corresponding numbers to use for each color.
 
 #### Pre-defined colors
 
@@ -63,11 +65,13 @@ Notice that terminal emulators must support these options. Among them, the under
 
 However, these formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`).
 
-Details about these can be printed on the shell by running *Salomon* with the `--format-list` command-line argument.
+Before using them (no matter in which environment or terminal emulator), run Salomon with the command-line argument
 
 ```
 ./salomon.sh --format-list
 ```
+
+to get an overview which options are available and if they are displayed correctly, see example 6 for details.
 
 [Top](#)
 
@@ -163,15 +167,19 @@ Available options (self-explaining), which can also be combined:
 | `-s`, `-strikethrough`             | Striked through |
 | `-u`, `-underline` , `-underlined` | Underlined      | 
 
+```
 lightred-bold               failed
 yellow-underlined           warning
 lightgreen-bold-underlined  success
+```
 
 Same with short variants of the formatting options:
 
+```
 lightred-b      failed
 yellow-u        warning
 lightgreen-b-u  success
+```
 
 ### Example 7
 
