@@ -24,7 +24,7 @@ The given terms will be processed case-insensitive and must neither contain unes
 
 For highlighting you can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based user interface (`tty`) you can only use the 16 pre-defined colors.
 
-You may run Salomon with the command-line argument to view the color table
+You may run *Salomon* with the command-line argument to view the color table
 
 ```
 ./salomon.sh --color-table
@@ -65,7 +65,7 @@ Notice that terminal emulators must support these options. Among them, the under
 
 However, these formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`).
 
-Before using them (no matter in which environment or terminal emulator), run Salomon with the command-line argument
+Before using them (no matter in which environment or terminal emulator), run *Salomon* with the command-line argument
 
 ```
 ./salomon.sh --format-list
@@ -154,9 +154,9 @@ Another additional way of highlighting lines are the additional formatting optio
 
 Notice that terminal emulators must support these options in order to use them. Among those, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
 
-However, these formatting options do not have any effect on a pure text-based interface (tty).
+However, these formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`).
 
-Available options (self-explaining), which can also be combined:
+Available options are the following which can also be combined:
 
 | Option                             | Effect          |
 | ---------------------------------- | --------------- |
@@ -166,6 +166,8 @@ Available options (self-explaining), which can also be combined:
 | `-i`, `-italic`                    | Italic          |
 | `-s`, `-strikethrough`             | Striked through |
 | `-u`, `-underline` , `-underlined` | Underlined      | 
+
+For example:
 
 ```
 lightred-bold               failed
