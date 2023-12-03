@@ -1,14 +1,26 @@
 # Color configuration files
 
 **Table of contents**
-*   [Configuration file structure](#configuration-file-structure)
+*   [Configuration file](#configuration-file)
 *   [Usage examples](#usage-examples)
 
 ----
 
-## Configuration file structure
+## Configuration file
 
-The given highlighting terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per rule are supported, see example 6 below for details.
+### Structure
+
+Each line has the same format which is a color name followed by a term, for example:
+
+```
+lightred    fail
+yellow      warn
+lightgreen  success
+```
+
+The given terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per rule are supported, see example 6 below for details.
+
+### Highlight using colors
 
 For highlighting you can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based user interface (`tty`) you can only use the 16 pre-defined colors.
 
@@ -18,7 +30,7 @@ Details about the numbers and the corresponding colors can be printed on the she
 ./salomon.sh --color-table
 ```
 
-### Pre-defined colors
+#### Pre-defined colors
 
 Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes and not supported for color configuration.
 
@@ -42,6 +54,20 @@ Below are the 16 pre-defined colors mentioned above. You can either give the col
 | 14 | `lightcyan`   | `aqua`    | `#00ffff` |
 | 15 | `white`       | `white`   | `#ffffff` |
 | 16 | `black`       | `black`   | `#000000` |
+
+### Highlight using formatting options
+
+Furthermore, you can also highlight lines with the additional [formatting options](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/format_list.gif) like bold and underlined text.
+
+Notice that terminal emulators must support these options. Among them, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
+
+However, these formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`).
+
+Details about these can be printed on the shell by running *Salomon* with the `--format-list` command-line argument.
+
+```
+./salomon.sh --format-list
+```
 
 [Top](#)
 
