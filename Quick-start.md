@@ -69,3 +69,5 @@ to get the requested result:
 ![Salomon output](https://raw.githubusercontent.com/urbanware-org/salomon/main/wiki/salomon_output_wide.png)
 
 The **analyze mode** (`--analyze`) used above will simply output the log file as it is when executing the command. If you want to follow the log file contents to instantly see when there are new entries, you may use the **monitor mode** (`--monitor`) instead.
+
+[Top](#)
