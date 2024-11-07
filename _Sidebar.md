@@ -13,7 +13,7 @@
 * Manually downloaded archive
     * [Verifying archive integrity](Verifying-archive-integrity)
     * [Installation script](Installation-script)<br/>(to install, update and uninstall)
-* [RPM package]
+* [RPM package](RPM-package)
 
 **Compatibility**
 
