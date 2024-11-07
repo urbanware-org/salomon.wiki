@@ -1,16 +1,16 @@
 # RPM package
 
 **Table of contents**
-*   [Installing](#installing)
-*   [Upgrading](#upgrading)
-*   [Uninstalling](#uninstalling)
+*   [Install package](#install-package)
+*   [Upgrade installation](#upgrade-installation)
+*   [Uninstall package](#uninstall-package)
 
 
 ----
 > [!IMPORTANT]
 > Installing *Salomon* using packages is currently experimental. Installing, upgrading and uninstalling is possible, but is not yet fully developed.
 
-## Installing
+## Install package
 You can install *Salomon* as follows. In this example version **1.23.1-1**.
 
 > [!WARNING]
@@ -28,7 +28,7 @@ When successful, *Salomon* has been installed to `/opt/salomon` as usual.
 
 [Top](#)
 
-## Upgrading
+## Upgrade installation
 
 You can upgrade *Salomon* for example from version **1.23.1-1** to version **1.23.2-1** as follows.
 
@@ -43,7 +43,7 @@ This will upgrade *Salomon*, but keep `salomon.cfg` as well as all config files 
 
 [Top](#)
 
-## Uninstalling
+## Uninstall package
 
 You can uninstall *Salomon* also using `rpm` (or via package manager) as follows.
 
