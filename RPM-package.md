@@ -19,6 +19,8 @@ rpm -ivh salomon-1.23.1-1.noarch.rpm
 
 When successful, *Salomon* has been installed to `/opt/salomon` as usual.
 
+[Top](#)
+
 ## Upgrading
 
 You can upgrade *Salomon* for example from version **1.23.1-1** to version **1.23.2-1** as follows.
@@ -31,6 +33,8 @@ rpm -Uvh salomon-1.23.2-1.noarch.rpm
 ```
 
 This will upgrade *Salomon*, but keep `salomon.cfg` as well as all config files inside the `colors` and `filters` sub-directories untained. However, no files with the `.rpmnew` suffix will be created in case the configs differ from those included in the package.
+
+[Top](#)
 
 ## Uninstalling
 
@@ -74,3 +78,5 @@ This way, you can backup the corresponding files (if needed) and remove `/opt/sa
 #### Untainted installation
 
 In case you neither changed any file nor added new ones inside `/opt/salomon` and its sub-directories, removing it will also entirely remove this directory.
+
+[Top](#)
