@@ -1,5 +1,12 @@
 # RPM package
 
+**Table of contents**
+*   [Installing](#installing)
+*   [Upgrading](#upgrading)
+*   [Uninstalling](#uninstalling)
+
+
+----
 > [!IMPORTANT]
 > Installing *Salomon* using packages is currently experimental. Installing, upgrading and uninstalling is possible, but is not yet fully developed.
 
