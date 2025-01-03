@@ -21,7 +21,7 @@ You can install *Salomon* as follows. In this example version **1.24.0-1**.
 Simply install the package using `rpm` (or via package manager):
 
 ```
-rpm -ivh salomon-1.23.1-1.noarch.rpm
+rpm -ivh salomon-1.24.0-1.noarch.rpm
 ```
 
 When successful, *Salomon* has been installed to `/opt/salomon` as usual.
@@ -30,13 +30,13 @@ When successful, *Salomon* has been installed to `/opt/salomon` as usual.
 
 ## Upgrade installation
 
-You can upgrade *Salomon* for example from version **1.23.1-1** to version **1.23.2-1** as follows.
+You can upgrade *Salomon* for example from version **1.23.2-1** to version **1.24.0-1** as follows.
 
 > [!NOTE]
 > Even though, the modified and added files should be kept automatically, backup all relevant configs to avoid any loss of data.
 
 ```
-rpm -Uvh salomon-1.23.2-1.noarch.rpm
+rpm -Uvh salomon-1.24.0-1.noarch.rpm
 ```
 
 This will upgrade *Salomon*, but keep `salomon.cfg` as well as all config files inside the `colors` and `filters` sub-directories untained. However, no files with the `.rpmnew` suffix will be created in case the configs differ from those included in the package.
