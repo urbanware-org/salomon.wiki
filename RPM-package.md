@@ -48,7 +48,7 @@ This will upgrade *Salomon*, but keep `salomon.cfg` as well as all config files 
 You can uninstall *Salomon* also using `rpm` (or via package manager) as follows.
 
 > [!NOTE]
-> Even though, the modified and added files should be kept automatically, backup all relevant configs to avoid any loss of data.
+> Even though, the modified and added files should remain untainted, backup all relevant configs to avoid any loss of data.
 
 ```
 rpm -ev salomon
