@@ -11,7 +11,7 @@
 > Installing *Salomon* using packages is currently experimental. Installing, upgrading and uninstalling is possible, but is not yet fully developed.
 
 ## Install package
-You can install *Salomon* as follows. In this example version **1.23.1-1**.
+You can install *Salomon* as follows. In this example version **1.24.0-1**.
 
 > [!WARNING]
 > Do **not** install *Salomon* via the package if it already was installed using its installation script before.
