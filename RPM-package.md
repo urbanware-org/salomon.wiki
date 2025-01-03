@@ -33,7 +33,7 @@ When successful, *Salomon* has been installed to `/opt/salomon` as usual.
 You can upgrade *Salomon* for example from version **1.23.2-1** to version **1.24.0-1** as follows.
 
 > [!NOTE]
-> Even though, the modified and added files should be kept automatically, backup all relevant configs to avoid any loss of data.
+> Even though, the modified and added files should remain untainted, backup all relevant configs to avoid any loss of data.
 
 ```
 rpm -Uvh salomon-1.24.0-1.noarch.rpm
