@@ -18,7 +18,11 @@ You can get started with *Salomon* in less than two minutes by reading the [quic
 
 ## Requirements
 
-You can get started with *Salomon* in less than two minutes by reading the [quick start guide](Quick-start).
+The *Salomon* project was developed on (and for) the *Bash* shell, which is the default shell on many *Unix*-like systems (or at least *Linux* distributions). No matter which shell you are using, the *Bash* shell (version 4 or higher) must be installed.
+
+You may run the [compatibility check script](https://github.com/urbanware-org/salomon/wiki/Compatibility-check-script) which returns if all requirements are fulfilled. The additional requirements should already be pre-installed or are optional in order to use certain features.
+
+Details about the additional requirements can be found in the included `REQUIREMENTS` file.
 
 [Top](#)
 
