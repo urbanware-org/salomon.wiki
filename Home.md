@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [Quick start](#quick-start)
+*   [Requirements](#requirements)
 *   [Documentation and usage](#documentation-and-usage)
 *   [Palette for 256 colors](#palette-for-256-colors)
 *   [Formatting options](#formatting-options)
@@ -10,6 +11,12 @@
 ----
 
 ## Quick start
+
+You can get started with *Salomon* in less than two minutes by reading the [quick start guide](Quick-start).
+
+[Top](#)
+
+## Requirements
 
 You can get started with *Salomon* in less than two minutes by reading the [quick start guide](Quick-start).
 
