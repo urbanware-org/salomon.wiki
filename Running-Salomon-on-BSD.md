@@ -25,9 +25,9 @@ The project has been tested on the following distributions, yet.
 
 | Release | Architecture | Bash | Comment                                |
 | ------: | :----------: | ---: | ---------------------------------------|
-|    12.0 | `amd64`      |  5.0 | Runs out of the box.                   |
-|    12.1 | `amd64`      |  5.0 | Runs out of the box.                   |
 |    13.0 | `amd64`      |  5.0 | Runs out of the box.                   |
+|    12.1 | `amd64`      |  5.0 | Runs out of the box.                   |
+|    12.0 | `amd64`      |  5.0 | Runs out of the box.                   |
 
 ### *NetBSD*
 
@@ -39,10 +39,10 @@ The project has been tested on the following distributions, yet.
 
 | Release | Architecture | Bash | Comment                                |
 | ------: | :----------: | ---: | ---------------------------------------|
-|     6.4 | `amd64`      |  4.4 | See [limitations](#limitations) below. |
-|     6.5 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
-|     6.6 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
 |     6.7 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
+|     6.6 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
+|     6.5 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
+|     6.4 | `amd64`      |  4.4 | See [limitations](#limitations) below. |
 
 [Top](#running-salomon-on-bsd)
 
