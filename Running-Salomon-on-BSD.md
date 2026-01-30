@@ -21,16 +21,28 @@ Originally, the development of the *BSD* port was started under *OpenBSD*, but h
 
 The project has been tested on the following distributions, yet.
 
-| Distribution | Version | Architecture | Bash | Comment                                |
-| ------------ | ------: | :----------: | ---: | ---------------------------------------|
-| *FreeBSD*    |    12.0 | `amd64`      |  5.0 | Runs out of the box.                   |
-| *FreeBSD*    |    12.1 | `amd64`      |  5.0 | Runs out of the box.                   |
-| *FreeBSD*    |    13.0 | `amd64`      |  5.0 | Runs out of the box.                   |
-| *NetBSD*     |     8.0 | `amd64`      |  5.0 | Runs out of the box.                   |
-| *OpenBSD*    |     6.4 | `amd64`      |  4.4 | See [limitations](#limitations) below. |
-| *OpenBSD*    |     6.5 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
-| *OpenBSD*    |     6.6 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
-| *OpenBSD*    |     6.7 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
+### *FreeBSD*
+
+| Release | Architecture | Bash | Comment                                |
+| ------: | :----------: | ---: | ---------------------------------------|
+|    12.0 | `amd64`      |  5.0 | Runs out of the box.                   |
+|    12.1 | `amd64`      |  5.0 | Runs out of the box.                   |
+|    13.0 | `amd64`      |  5.0 | Runs out of the box.                   |
+
+### *NetBSD*
+
+| Release | Architecture | Bash | Comment                                |
+| ------: | :----------: | ---: | ---------------------------------------|
+|     8.0 | `amd64`      |  5.0 | Runs out of the box.                   |
+
+### *OpenBSD*
+
+| Release | Architecture | Bash | Comment                                |
+| ------: | :----------: | ---: | ---------------------------------------|
+|     6.4 | `amd64`      |  4.4 | See [limitations](#limitations) below. |
+|     6.5 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
+|     6.6 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
+|     6.7 | `amd64`      |  5.0 | See [limitations](#limitations) below. |
 
 [Top](#running-salomon-on-bsd)
 
