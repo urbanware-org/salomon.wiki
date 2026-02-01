@@ -23,27 +23,27 @@ The project has been tested (with the *Bash* shell installed) on the following d
 
 ### *FreeBSD*
 
-| Release | Architecture | *Bash* | Comment                                         |
-| ------: | :----------: | -----: | ----------------------------------------------- |
-|    15.0 | `amd64`      |    5.3 | Runs out of the box, with no limitations known. |
-|    13.0 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
-|    12.1 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
-|    12.0 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
+| Release | Architecture | *Bash* | *Salomon*     | Comment                                         |
+| ------: | :----------: | -----: | ------------- |------------------------------------------------ |
+|    15.0 | `amd64`      |    5.3 | Not specified | Runs out of the box, with no limitations known. |
+|    13.0 | `amd64`      |    5.0 | Not specified | Runs out of the box, with no limitations known. |
+|    12.1 | `amd64`      |    5.0 | Not specified | Runs out of the box, with no limitations known. |
+|    12.0 | `amd64`      |    5.0 | Not specified | Runs out of the box, with no limitations known. |
 
 ### *NetBSD*
 
-| Release | Architecture | *Bash* | Comment                                         |
-| ------: | :----------: | -----: | ----------------------------------------------- |
-|     8.0 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
+| Release | Architecture | *Bash* | *Salomon*     | Comment                                         |
+| ------: | :----------: | -----: | ------------- |------------------------------------------------ |
+|     8.0 | `amd64`      |    5.0 | Not specified | Runs out of the box, with no limitations known. |
 
 ### *OpenBSD*
 
-| Release | Architecture | *Bash* | Comment                                                                 |
-| ------: | :----------: | -----: | ----------------------------------------------------------------------- |
-|     6.7 | `amd64`      |    5.0 | Runs out of the box, with some [limitations](#limitations) (see below). |
-|     6.6 | `amd64`      |    5.0 | Runs out of the box, with some [limitations](#limitations) (see below). |
-|     6.5 | `amd64`      |    5.0 | Runs out of the box, with some [limitations](#limitations) (see below). |
-|     6.4 | `amd64`      |    4.4 | Runs out of the box, with some [limitations](#limitations) (see below). |
+| Release | Architecture | *Bash* | *Salomon*     | Comment                                                                 |
+| ------: | :----------: | -----: | ------------- | ----------------------------------------------------------------------- |
+|     6.7 | `amd64`      |    5.0 | Not specified | Runs out of the box, with some [limitations](#limitations) (see below). |
+|     6.6 | `amd64`      |    5.0 | Not specified | Runs out of the box, with some [limitations](#limitations) (see below). |
+|     6.5 | `amd64`      |    5.0 | Not specified | Runs out of the box, with some [limitations](#limitations) (see below). |
+|     6.4 | `amd64`      |    4.4 | Not specified | Runs out of the box, with some [limitations](#limitations) (see below). |
 
 [Top](#running-salomon-on-bsd)
 
