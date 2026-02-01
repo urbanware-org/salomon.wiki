@@ -25,7 +25,7 @@ If you want to redirect or suppress the standard output, you can evaluate the ex
 | Exit code | Result                                                                           |
 | --------- | -------------------------------------------------------------------------------- |
 | 0         | Compatibility check succeeded                                                    |
-| 1         | Either the *Bash* shell is missing or it has not been used to execute the script |
+| 1         | *Bash* shell is not installed                                                    |
 | 2         | Compatibility check failed                                                       |
 | 3         | Compatibility check succeeded, except for optional tools                         |
 | 4         | Script must be run explicitly using the *Bash* shell                             |
