@@ -19,7 +19,7 @@ The command-line arguments and the configuration files as well as the functional
 
 Originally, the development of the *BSD* port was started under *OpenBSD*, but has moved to *FreeBSD*. This also is the only *BSD* derivate where the project is being tested (more or less) regularly.
 
-The project has been tested on the following distributions, yet (with the *Bash* shell installed).
+The project has been tested (with the *Bash* shell installed) on the following distributions, yet.
 
 ### *FreeBSD*
 
