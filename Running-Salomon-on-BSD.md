@@ -19,12 +19,13 @@ The command-line arguments and the configuration files as well as the functional
 
 Originally, the development of the *BSD* port was started under *OpenBSD*, but has moved to *FreeBSD*. This also is the only *BSD* derivate where the project is being tested (more or less) regularly.
 
-The project has been tested on the following distributions, yet.
+The project has been tested on the following distributions, yet (with the *Bash* shell installed).
 
 ### *FreeBSD*
 
 | Release | Architecture | *Bash* | Comment                                         |
 | ------: | :----------: | -----: | ----------------------------------------------- |
+|    15.0 | `amd64`      |    5.3 | Runs out of the box, with no limitations known. |
 |    13.0 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
 |    12.1 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
 |    12.0 | `amd64`      |    5.0 | Runs out of the box, with no limitations known. |
