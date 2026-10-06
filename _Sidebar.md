@@ -21,7 +21,7 @@
 
 **Configuration**
 
-* [Color configuration files](Color-configuration-files)<br/>(for colors and formats)
+* [Color configuration files](Color-configuration-files)<br/>(for colorization and formatting)
 
 ***Salomon-BSD***
 
