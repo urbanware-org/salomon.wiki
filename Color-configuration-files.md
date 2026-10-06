@@ -36,7 +36,7 @@ to see which colors are supported by the terminal emulator and to get the corres
 
 Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes and not supported for color configuration.
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_predef_colors.png" alt="Pre-defined color palette"/>
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_colors_predef" alt="Pre-defined color palette"/>
 
 | #  | Color name    | HTML spec | Hex code  |
 | -- | ------------- | --------- | --------- |
