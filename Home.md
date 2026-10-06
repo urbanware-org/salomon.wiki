@@ -40,9 +40,7 @@ There also is the a dialog-based help script (`help.sh`) which simply displays t
 
 Since *Salomon* version 1.8.0, you can choose from a 256-color palette instead of just the first typical 16 pre-defined colors to highlight the output.
 
-Further information can be found on the [color configuration files](Color-configuration-files) page as well as inside the file `sample_colors.cfg` located in the `colors` sub-directory.
-
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_color_table.png" alt="256-color palette"/>
+Further information can be found on the [color configuration files](Color-configuration-files) page.
 
 [Top](#)
 
