@@ -22,15 +22,26 @@ The given terms will be processed case-insensitive and must neither contain unes
 
 ### Highlight using colors
 
-For highlighting you can either choose from 16 pre-defined color names (see below) or give a number from `0` to `255` to use a [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png) (depending on the terminal emulator on the graphical user interface). Notice that when using a pure text-based user interface (`tty`) you can only use the 16 pre-defined colors.
+Depending on your environment and the terminal emulator used you have the following options to colorize the output.
 
-You may run *Salomon* with the command-line argument to view the color table
+you can either choose from 16 pre-defined colors or give a number from `0` to `255` to use the 256-color palette (depending on the terminal emulator on the graphical user interface).
+
+#### Color palette
+
+You can choose a color from the 256-color palette using the corresponding number between `0` and `255`.
+
+> [!NOTE]
+> When using a pure text-based user interface (`tty`) you can only use 16 pre-defined colors.
+
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_color_table.png" alt="Pre-defined color palette"/>
+
+<br/>You may run *Salomon* with the command-line argument to view the color table
 
 ```
 ./salomon.sh --color-table
 ```
 
-to see which colors are supported by the terminal emulator and to get the corresponding numbers to use for each color.
+to see which colors are supported by the terminal emulator and which of them are suitable for your terminal apperance.
 
 #### Pre-defined colors
 
