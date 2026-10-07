@@ -70,7 +70,9 @@ Below are the 16 pre-defined colors mentioned above. You can either give the col
 
 ### Highlight using formatting options
 
-Furthermore, you can also highlight lines with the additional [formatting options](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/format_list.gif) like bold and underlined text.
+Furthermore, you can also highlight lines with these additional formatting options.
+
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_format_list.gif" alt="Formatting options"/>
 
 Notice that terminal emulators must support these options. Among them, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
 
@@ -156,7 +158,7 @@ If you want to highlight several words in a row, for example `has failed` in a l
 you can do this as follows. Notice that spaces must be escaped using a backslash as enclosing by quotes will not work. Furthermore, the given terms must be directly consecutive.
 
 ```
-lightred    has\ failed
+lightred    has failed
 ```
 
 ### Example 6
