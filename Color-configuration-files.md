@@ -155,7 +155,7 @@ If you want to highlight several words in a row, for example `has failed` in a l
 2014-04-02 01:04:34 Warning: At least one process has failed
 ```
 
-you can do this as follows. Notice that spaces must be escaped using a backslash as enclosing by quotes will not work. Furthermore, the given terms must be directly consecutive.
+you can do this as follows.
 
 ```
 lightred    has failed
