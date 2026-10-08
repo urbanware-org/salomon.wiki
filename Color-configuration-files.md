@@ -32,7 +32,6 @@ Depending on your terminal emulator and environment there are the following opti
 > [!NOTE]
 > When using a pure text-based user interface (`tty`) you can only use the 16 pre-defined colors.
 
-
 ### Color palette
 
 The 256-color palette provides the following colors, simply identified by palette indexes from `0` to `255`.
@@ -45,9 +44,9 @@ The 256-color palette provides the following colors, simply identified by palett
 ./salomon.sh --color-table
 ```
 
-to see which colors are supported by the terminal emulator you are using and which of them are most suitable for your terminal appearance.
+to see which colors are supported by the terminal emulator you are using and which of them are most suitable for your terminal appearance. To use a color, the line inside the color configuration must begin with the corresponding number, see [example 3](#example-3).
 
-#### Pre-defined colors
+### Pre-defined colors
 
 Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes here and not are supported in the color configuration file.
 
@@ -64,32 +63,26 @@ Below are the 16 pre-defined colors mentioned above. You can either give the col
 | 6  | `darkcyan`    | `teal`    | `#008080` |   | 14 | `lightcyan`   | `aqua`    | `#00ffff` |
 | 7  | `lightgray`   | `silver`  | `#c0c0c0` |   | 15 | `white`       | `white`   | `#ffffff` |
 
-
-
-
-
-
-
-
-
+[Top](#)
 
 ## Highlight using formatting options
 
-Furthermore, you can also highlight lines with these additional formatting options.
+Furthermore, you can also highlight lines with additional formatting options.
+
+> [!NOTE]
+> Not all terminal emulators support each of them. Furthermore, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
 
 <img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_format_list.gif" alt="Formatting options"/>
 
-Notice that terminal emulators must support these options. Among them, the underline option should directly work, the bold option depends on the preferences of the terminal emulator, as bold text can be disabled permanently.
+Some of those formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`)
 
-However, these formatting options do not have any (or at least unexpected) effects on a pure text-based interface (`tty`).
-
-Before using them (no matter in which environment or terminal emulator), run *Salomon* with the command-line argument to view the format list
+Before using them, run *Salomon* with the command-line argument to view the format list
 
 ```
 ./salomon.sh --format-list
 ```
 
-to get an overview which options are available and if they are displayed correctly, see example 6 for details.
+to get an overview which options are available and if they are displayed correctly, see [example 6](#example-6) for details.
 
 [Top](#)
 
@@ -126,7 +119,7 @@ Requested result:
 
  * Lines containing the term `important` shall be highlighted in **orange**.
 
-There is no color name for orange, so it must be given via color code from the [256-color palette](https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_256colors.png). As already mentioned [above](#configuration-file-structure), there may be some restrictions, depending on the terminal emulator.
+There is no color name for orange, so it must be given via color code from the [256-color palette](#color-palette). As already mentioned above, there may be some restrictions, depending on the terminal emulator and environment used.
 
 Inside the palette there are various shades of orange, color **214** amongst them. So, instead of a color name, the corresponding number must be given.
 
