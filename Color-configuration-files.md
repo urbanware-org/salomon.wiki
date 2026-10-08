@@ -1,16 +1,16 @@
 # Color configuration files
 
 **Table of contents**
-*   [Configuration file](#configuration-file)
+*   [Structure](#structure)
+*   [Highlight using colors](#highlight-using-colors)
+*   [Highlight using formatting options](#highlight-using-formatting-options) 
 *   [Usage examples](#usage-examples)
 
 ----
 
-## Configuration file
+## Structure
 
-### Structure
-
-Each line has the same format which is a color name followed by a term, for example:
+The color configuration files have a very simple structure. Each line has the same format which is a color name followed by a term, for example:
 
 ```
 lightred    fail
@@ -18,22 +18,26 @@ yellow      warn
 lightgreen  success
 ```
 
-The given terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per rule are supported, see example 5 below for details.
+The given terms will be processed case-insensitive and must neither contain unescaped spaces nor any quotes. Multiple consecutive terms per line (or rule) are supported, see [example 5](#example-5) below for details.
 
-### Highlight using colors
+[Top](#)
 
-Depending on your environment and the terminal emulator used you have the following options to colorize the output.
+## Highlight using colors
 
-you can either choose from 16 pre-defined colors or give a number from `0` to `255` to use the 256-color palette (depending on the terminal emulator on the graphical user interface).
+Depending on your terminal emulator and environment there are the following options choose from:
 
-#### Color palette
-
-You can choose a color from the 256-color palette using the corresponding number between `0` and `255`.
+*   256-color palette
+*   16 pre-defined colors
 
 > [!NOTE]
-> When using a pure text-based user interface (`tty`) you can only use 16 pre-defined colors.
+> When using a pure text-based user interface (`tty`) you can only use the 16 pre-defined colors.
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_color_table.png" alt="Pre-defined color palette"/>
+
+### Color palette
+
+The 256-color palette provides the following colors, simply identified by palette indexes from `0` to `255`.
+
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_color_table.png" alt="256-color palette"/>
 
 <br/>You may run *Salomon* with the command-line argument to view the color table
 
@@ -41,34 +45,35 @@ You can choose a color from the 256-color palette using the corresponding number
 ./salomon.sh --color-table
 ```
 
-to see which colors are supported by the terminal emulator and which of them are suitable for your terminal apperance.
+to see which colors are supported by the terminal emulator you are using and which of them are most suitable for your terminal appearance.
 
 #### Pre-defined colors
 
-Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes and not supported for color configuration.
+Below are the 16 pre-defined colors mentioned above. You can either give the color names or its HTML specifications. Notice that the hexadecimal values are only for informational purposes here and not are supported in the color configuration file.
 
-<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_colors_predef.png" alt="Pre-defined color palette"/>
+<img src="https://raw.githubusercontent.com/urbanware-org/salomon/master/wiki/salomon_colors_predef.png" alt="16 pre-defined colors"/>
 
-| #  | Color name    | HTML spec | Hex code  |
-| -- | ------------- | --------- | --------- |
-| 1  | `darkred`     | `maroon`  | `#800000` |
-| 2  | `darkgreen`   | `green`   | `#008000` |
-| 2  | `brown`       | `olive`   | `#808000` |
-| 4  | `darkblue`    | `navy`    | `#000080` |
-| 5  | `darkpurple`  | `purple`  | `#800080` |
-| 6  | `darkcyan`    | `teal`    | `#008080` |
-| 7  | `lightgray`   | `silver`  | `#c0c0c0` |
-| 8  | `darkgray`    | `gray`    | `#808080` |
-| 9  | `lightred`    | `red`     | `#ff0000` |
-| 10 | `lightgreen`  | `lime`    | `#00ff00` |
-| 11 | `yellow`      | `yellow`  | `#ffff00` |
-| 12 | `lightblue`   | `blue`    | `#0000ff` |
-| 13 | `lightpurple` | `fuchsia` | `#ff00ff` |
-| 14 | `lightcyan`   | `aqua`    | `#00ffff` |
-| 15 | `white`       | `white`   | `#ffffff` |
-| 16 | `black`       | `black`   | `#000000` |
+| #  | Color name    | HTML spec | Hex code  |   |  #  | Color name    | HTML spec | Hex code |
+| -: | ------------- | --------- | --------- | - |  -: | ------------- | --------- | --------- |
+| 0  | `black`       | `black`   | `#000000` |   |  8 | `darkgray`    | `gray`    | `#808080` |
+| 1  | `darkred`     | `maroon`  | `#800000` |   |  9 | `lightred`    | `red`     | `#ff0000` |
+| 2  | `darkgreen`   | `green`   | `#008000` |   | 10 | `lightgreen`  | `lime`    | `#00ff00` |
+| 2  | `brown`       | `olive`   | `#808000` |   | 11 | `yellow`      | `yellow`  | `#ffff00` |
+| 4  | `darkblue`    | `navy`    | `#000080` |   | 12 | `lightblue`   | `blue`    | `#0000ff` |
+| 5  | `darkpurple`  | `purple`  | `#800080` |   | 13 | `lightpurple` | `fuchsia` | `#ff00ff` |
+| 6  | `darkcyan`    | `teal`    | `#008080` |   | 14 | `lightcyan`   | `aqua`    | `#00ffff` |
+| 7  | `lightgray`   | `silver`  | `#c0c0c0` |   | 15 | `white`       | `white`   | `#ffffff` |
 
-### Highlight using formatting options
+
+
+
+
+
+
+
+
+
+## Highlight using formatting options
 
 Furthermore, you can also highlight lines with these additional formatting options.
 
